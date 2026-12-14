@@ -3,7 +3,11 @@
 // stage for second t. render.js steps t frame by frame and records it.
 (function () {
   const TL = globalThis.TL;
-  const W = 1920, H = 1080;
+  // Two cuts from one source: landscape 16:9 (index.html) and portrait 9:16 (vertical.html, <html class="v">).
+  // V(a, b) picks the landscape value a or the portrait value b.
+  const VERT = document.documentElement.classList.contains('v');
+  const V = (a, b) => (VERT ? b : a);
+  const W = V(1920, 1080), H = V(1080, 1920);
   const A = (n) => `../assets/${n}`;
 
   // ---------------------------------------------------------------- helpers
@@ -124,6 +128,8 @@
   const boxTxt = box.querySelector('.txt'), caret = box.querySelector('.caret');
   const flurry = TL.FLURRY.map((f) => el('div', 'abs flurry', oWrap, f.text));
 
+  // portrait: the worries crowd the space above and below the search box
+  const FLV = [[0.28, 0.215], [0.74, 0.255], [0.25, 0.64], [0.76, 0.665], [0.36, 0.745], [0.66, 0.175], [0.72, 0.775], [0.42, 0.29]];
   function updOpen(lt, t) {
     F.hudTheme = 'dark';
     css(clock, { opacity: win(t, 0.5, 15, 0.8, 0) });
@@ -142,7 +148,8 @@
     TL.Q.forEach((q, i) => {
       const e = E.out3(P(t, q.enter, q.enter + 0.38));
       let k = 0; for (let j = i + 1; j < TL.Q.length; j++) k += E.out3(P(t, TL.Q[j].enter, TL.Q[j].enter + 0.38));
-      const y = lerp(540, 440, e) - k * 58;
+      const BT = V(520, 1000); // search box top
+      const y = lerp(BT + 20, BT - 80, e) - k * 58;
       hist[i].style.top = y + 'px';
       hist[i].style.opacity = e * Math.max(0.16, 0.92 - 0.15 * k);
       show(hist[i], t >= q.enter);
@@ -151,7 +158,8 @@
     TL.FLURRY.forEach((f, i) => {
       const p = E.out3(P(t, f.t, f.t + 0.3));
       const dx = Math.sin(t * 0.9 + i * 1.7) * 6, dy = Math.cos(t * 0.7 + i) * 5;
-      css(flurry[i], { left: f.x * W + 'px', top: f.y * H + 'px', opacity: p * 0.95, transform: `translate(-50%,-50%) translate(${dx}px,${dy}px) scale(${lerp(1.15, 1, p)})`, filter: p < 1 ? `blur(${(1 - p) * 8}px)` : 'none' });
+      const [fx, fy] = VERT ? FLV[i] : [f.x, f.y];
+      css(flurry[i], { left: fx * W + 'px', top: fy * H + 'px', opacity: p * 0.95, transform: `translate(-50%,-50%) translate(${dx}px,${dy}px) scale(${lerp(1.15, 1, p)})`, filter: p < 1 ? `blur(${(1 - p) * 8}px)` : 'none' });
       show(flurry[i], t >= f.t);
     });
     // pressure: the frame shakes, everything darkens, hard cut to black
@@ -168,10 +176,10 @@
   // ================================================================ TITLE 15–20
   const title = scene('title', TL.S.title[0], TL.S.title[1], updTitle);
   const tWrap = el('div', 'layer', title);
-  const tl1 = split(el('div', 'center-stack l1', tWrap, '在泰国建厂，', { top: '330px' }));
-  const tl2 = split(el('div', 'center-stack l2', tWrap, '你最<span class="g">怕</span>什么？', { top: '478px' }));
-  const trule = el('div', 'rule', tWrap, null, { top: '676px' });
-  const ten = el('div', 'center-stack en', tWrap, 'BUILDING A FACTORY IN THAILAND · WHAT SCARES YOU MOST', { top: '718px' });
+  const tl1 = split(el('div', 'center-stack l1', tWrap, '在泰国建厂，', { top: V(330, 750) + 'px' }));
+  const tl2 = split(el('div', 'center-stack l2', tWrap, '你最<span class="g">怕</span>什么？', { top: V(478, 898) + 'px' }));
+  const trule = el('div', 'rule', tWrap, null, { top: V(676, 1096) + 'px' });
+  const ten = el('div', 'center-stack en', tWrap, V('BUILDING A FACTORY IN THAILAND · WHAT SCARES YOU MOST', 'BUILDING A FACTORY IN THAILAND<br>WHAT SCARES YOU MOST'), { top: V(718, 1138) + 'px' });
   function updTitle(lt) {
     F.hudTheme = 'dark'; F.hudLow = true;
     reveal(tl1, lt, 0.08, { stagger: 0.07, dur: 0.8, blur: 14, dy: 16 });
@@ -185,16 +193,17 @@
   // ================================================================ MANIFESTO 20–25
   const man = scene('manifesto', TL.S.manifesto[0], TL.S.manifesto[1], updMan);
   const mWrap = el('div', 'layer', man);
-  const m1 = split(el('div', 'center-stack m1', mWrap, '这部片子，不说我们<span class="strike">多专业、多强大<i></i></span>。', { top: '400px' }));
+  const M1T = V(400, 800), M1UP = V(300, 600);
+  const m1 = split(el('div', 'center-stack m1', mWrap, `这部片子，${V('', '<br>')}不说我们<span class="strike">多专业、多强大<i></i></span>。`, { top: M1T + 'px' }));
   const strikeI = m1.querySelector('.strike i');
-  const m2 = split(el('div', 'center-stack m2', mWrap, '你怕什么，我们就<span class="g">拿出什么</span>。', { top: '468px' }));
-  const m3 = el('div', 'center-stack m3', mWrap, '5 个担心 &nbsp;·&nbsp; 5 份证据', { top: '660px' });
+  const m2 = split(el('div', 'center-stack m2', mWrap, `你怕什么，${V('', '<br>')}我们就<span class="g">拿出什么</span>。`, { top: V(468, 870) + 'px' }));
+  const m3 = el('div', 'center-stack m3', mWrap, '5 个担心 &nbsp;·&nbsp; 5 份证据', { top: V(660, 1210) + 'px' });
   function updMan(lt) {
     F.hudTheme = 'dark'; F.hudLow = true; F.hudOpacity = 0.55;
     reveal(m1, lt, 0.15, { stagger: 0.04, dur: 0.5, blur: 8 });
     strikeI.style.transform = `scaleX(${E.io3(P(lt, 1.45, 1.85))})`;
     const up = E.io3(P(lt, 2.2, 2.7));
-    css(m1, { top: lerp(400, 300, up) + 'px', opacity: 1 - up * 0.62 });
+    css(m1, { top: lerp(M1T, M1UP, up) + 'px', opacity: 1 - up * 0.62 });
     reveal(m2, lt, 2.45, { stagger: 0.055, dur: 0.6, blur: 10 });
     m3.style.opacity = E.smooth(P(lt, 3.4, 3.9));
     mWrap.style.opacity = 1 - E.smooth(P(lt, 4.55, 4.98));
@@ -203,11 +212,16 @@
   // ================================================================ CHAPTERS
   const CH = [
     { fear: '「钱打过去，<br>人找不到了。」', q: 1, title: '泰国商业发展厅（DBD）· 公司注册证书', answer: '查得到，也找得到。' },
-    { fear: '「我说的，<br>泰国工人听不懂。」', q: 2, title: '三种语言 · 一份业主名单', answer: '你说中文就行。剩下的，我们去说。' },
-    { fear: '「装修一家，水电一家，机电一家。<br>出了事，三家互相推。」', q: 3, title: '6 个项目，各做了哪几样', answer: '一个项目，一个负责人。出了事，只找一家。' },
-    { fear: '「变电站、冷水机组、数据中心……<br>他们真干过吗？」', q: 4, title: '机电安装 · 项目现场', answer: '这些不是图库。是我们装的。' },
-    { fear: '「我人在国内。<br>工地什么样，我根本看不见。」', q: 5, title: '项目现场 · 实拍', answer: '看得见，才放心。' },
+    { fear: '「我说的，<br>泰国工人听不懂。」', q: 2, title: '三种语言 · 一份业主名单', answer: '你说中文就行。剩下的，我们去说。',
+      answerV: '你说中文就行。<br>剩下的，我们去说。' },
+    { fear: '「装修一家，水电一家，机电一家。<br>出了事，三家互相推。」', q: 3, title: '6 个项目，各做了哪几样', answer: '一个项目，一个负责人。出了事，只找一家。',
+      fearV: '「装修一家，水电一家，<br>机电一家。<br>出了事，三家互相推。」', answerV: '一个项目，一个负责人。<br>出了事，只找一家。' },
+    { fear: '「变电站、冷水机组、数据中心……<br>他们真干过吗？」', q: 4, title: '机电安装 · 项目现场', answer: '这些不是图库。是我们装的。',
+      fearV: '「变电站、冷水机组、<br>数据中心……<br>他们真干过吗？」', answerV: '这些不是图库。<br>是我们装的。' },
+    { fear: '「我人在国内。<br>工地什么样，我根本看不见。」', q: 5, title: '项目现场 · 实拍', answer: '看得见，才放心。',
+      fearV: '「我人在国内。<br>工地什么样，<br>我根本看不见。」' },
   ];
+  if (VERT) CH.forEach((c) => { if (c.fearV) c.fear = c.fearV; if (c.answerV) c.answer = c.answerV; });
   const BUILD = [buildC1, buildC2, buildC3, buildC4, buildC5];
   CH.forEach((c, i) => {
     const t0 = TL.S.ch[i];
@@ -218,7 +232,7 @@
     const tag = el('div', 'abs tag', fear, `<span>担心 0${i + 1} / 05</span><i></i><span>FEAR</span>`);
     const quote = split(el('div', 'abs quote', fear, c.fear));
     const lines = (c.fear.match(/<br>/g) || []).length + 1;
-    const qs = el('div', 'abs q-search', fear, `${searchSVG(24, 'rgba(242,240,236,.45)')}<span>${TL.Q[c.q].text}</span>`, { top: 392 + lines * 115 + 46 + 'px' });
+    const qs = el('div', 'abs q-search', fear, `${searchSVG(24, 'rgba(242,240,236,.45)')}<span>${TL.Q[c.q].text}</span>`, { top: V(392 + lines * 115, 800 + lines * 102) + 46 + 'px' });
     // evidence (paper)
     const sheet = el('div', 'sheet paper', sec, null, { backgroundImage: `url(${PAPER})` });
     const head = el('div', 'head', sheet, `<div class="k">证据 <b>0${i + 1}</b> / 05</div><i></i><div class="t">${c.title}</div>`);
@@ -273,12 +287,16 @@
     const co = el('div', 'callouts', body);
     const c1 = el('div', 'co', co, `<div class="l">法人注册号 · REGISTRATION NO.</div><div class="v"></div><div class="s">泰国商业发展厅（DBD）· 罗勇府注册处 签发</div>`);
     const c1v = c1.querySelector('.v');
-    const c2 = el('div', 'co', co, `<div class="l">登记信息 · ON RECORD</div><div class="grid">
+    // portrait: the registration number stays; "on record" then "verify" share one slot below it
+    const slot = VERT ? el('div', null, co, null, { position: 'relative' }) : co;
+    const c2 = el('div', 'co', slot, `<div class="l">登记信息 · ON RECORD</div><div class="grid">
       <div class="gk">注册资本</div><div class="gv">5,000,000 泰铢</div>
       <div class="gk">注册地址</div><div class="gv" style="font-size:28px">罗勇府 Pluak Daeng 县 · 998/103 Moo 4</div>
       <div class="gk r27">经营范围</div><div class="gv r27">27 项</div></div>`);
     const r27 = [...c2.querySelectorAll('.r27')];
-    const c3 = el('div', 'co', co, `<div class="l">怎么核验 · VERIFY</div><div class="big">扫证书上的二维码，或登录 DBD 官网<br><b style="font-family:JBMono">dbd.go.th</b>，输入注册号查询。</div>`);
+    const c3 = el('div', 'co', slot, `<div class="l">怎么核验 · VERIFY</div><div class="big">扫证书上的二维码，或登录 DBD 官网<br><b style="font-family:JBMono">dbd.go.th</b>，输入注册号查询。</div>`,
+      VERT ? { position: 'absolute', left: '0px', right: '0px', top: '0px' } : null);
+    const [VCX, VCY] = V([400, 345], [468, 260]); // centre of the certificate viewer
     const K = [[3.2, 655, 600, 0.6], [3.95, 655, 600, 0.6], [4.55, 612, 524, 1.12], [5.95, 612, 524, 1.12], [6.5, 640, 850, 0.86], [8.15, 640, 850, 0.86], [8.75, 1005, 1728, 1.45], [10.9, 1005, 1728, 1.45], [11.9, 655, 930, 0.41]];
     function camAt(lt) {
       if (lt <= K[0][0]) return K[0].slice(1);
@@ -287,9 +305,9 @@
     }
     return (lt) => {
       const [fx, fy, s] = camAt(lt);
-      cam.style.transform = `translate(${400 - fx * s}px, ${345 - fy * s}px) scale(${s})`;
+      cam.style.transform = `translate(${VCX - fx * s}px, ${VCY - fy * s}px) scale(${s})`;
       drawPath(mReg, lt, 4.45, 4.95); drawPath(mCap, lt, 6.45, 6.85); drawPath(mAddr, lt, 6.85, 7.25); drawPath(m27, lt, 7.3, 7.65); drawPath(mQR, lt, 8.85, 9.3);
-      slideIn(c1, lt, 4.4); slideIn(c2, lt, 6.4); slideIn(c3, lt, 8.85);
+      slideIn(c1, lt, 4.4); slideIn(c2, lt, 6.4, VERT ? { fadeOut: [8.5, 8.8] } : {}); slideIn(c3, lt, 8.85);
       r27.forEach((e) => (e.style.opacity = E.smooth(P(lt, 7.3, 7.7))));
       const n = clamp(Math.floor((lt - TL.C1_REG_TYPE) * TL.C1_REG_CPS) + 1, 0, TL.REG_NO.length);
       c1v.textContent = lt < TL.C1_REG_TYPE ? ' ' : TL.REG_NO.slice(0, n) + (n < TL.REG_NO.length ? '▍' : '');
@@ -300,19 +318,19 @@
   function buildC2(body) {
     const pa = el('div', 'layer', body);
     const rows = [
-      ['zh', '中文 · 跟你', '顺泰建筑工程有限公司', 262],
-      ['th', '泰语 · 跟工人', 'บริษัท ชุนไท่ คอนสตรัคชั่น เอ็นจิเนียริ่ง จำกัด', 410],
-      ['en', '英文 · 跟图纸和设备', 'CHUN THAI CONSTRUCTION ENGINEERING CO., LTD.', 556],
+      ['zh', '中文 · 跟你', '顺泰建筑工程有限公司', V(262, 470)],
+      ['th', '泰语 · 跟工人', `บริษัท ชุนไท่ คอนสตรัคชั่น${V(' ', '<br>')}เอ็นจิเนียริ่ง จำกัด`, V(410, 660)],
+      ['en', '英文 · 跟图纸和设备', `CHUN THAI CONSTRUCTION${V(' ', '<br>')}ENGINEERING CO., LTD.`, V(556, 880)],
     ].map(([k, lab, val, top]) => { const r = el('div', 'lang-row ' + k, pa, `<div class="lk">${lab}</div><div class="lv">${val}</div>`, { top: top + 'px' }); return r; });
     const zhv = split(rows[0].querySelector('.lv'));
-    const cap = el('div', 'lang-cap', pa, '同一家公司，三种语言。', { top: '700px' });
+    const cap = el('div', 'lang-cap', pa, '同一家公司，三种语言。', { top: V(700, 1140) + 'px' });
     const pb = el('div', 'layer', body);
     const ro = el('div', 'roster', pb, `<div class="rh">做过的项目业主 · PROJECT OWNERS</div>`);
     const owners = [['幸运科技汽车配件', '春武里'], ['卓越新能源', '罗勇'], ['瀚兴', '罗勇'], ['加文 JIAWEN', '罗勇'], ['建霖', '罗勇'], ['秦淮数据', '泰国']];
     const rr = owners.map(([n, p]) => el('div', 'rr', ro, `<div class="n">${n}</div><div class="p">${p}</div>`));
     const rh = ro.querySelector('.rh');
-    const pr = el('div', 'print', pb, `<div class="ph" style="width:736px;height:532px"><img src="${A('lucky-mep-plan.jpg')}" style="object-fit:contain;background:#fff"></div><div class="lb"><span>幸运科技项目 · 机电及管线平面布置图</span><span>DRAWING</span></div>`, { left: '1000px', top: '176px' });
-    const tape = el('div', 'tape', pr, null, { left: '320px', top: '-16px', transform: 'rotate(-3deg)' });
+    const pr = el('div', 'print', pb, `<div class="ph" style="width:${V(736, 700)}px;height:${V(532, 506)}px"><img src="${A('lucky-mep-plan.jpg')}" style="object-fit:contain;background:#fff"></div><div class="lb"><span>幸运科技项目 · 机电及管线平面布置图</span><span>DRAWING</span></div>`, { left: V(1000, 178) + 'px', top: V(176, 400) + 'px' });
+    const tape = el('div', 'tape', pr, null, { left: V(320, 300) + 'px', top: '-16px', transform: 'rotate(-3deg)' });
     const cap2 = el('div', 'c2-cap', pb, '这 6 个项目的业主，大多和你一样——<b>从中国来泰国开厂</b>。');
     return (lt) => {
       // part A
@@ -334,11 +352,11 @@
   // ---------------- C3: who did what — the matrix
   function buildC3(body) {
     const mx = el('div', 'mx', body);
-    const hd = el('div', 'hd', mx, ['项目', '地点 · 规模', '室内外装修', '水电安装', '机电安装'].map((x) => `<div>${x}</div>`).join(''));
+    const hd = el('div', 'hd', mx, (VERT ? ['项目 · 地点 · 规模', '室内外装修', '水电安装', '机电安装'] : ['项目', '地点 · 规模', '室内外装修', '水电安装', '机电安装']).map((x) => `<div>${x}</div>`).join(''));
     const ns = 'http://www.w3.org/2000/svg';
     const cells = [];
     const rows = TL.MATRIX.map((m, i) => {
-      const r = el('div', 'r', mx, `<div class="n">${m[0]}</div><div class="p">${m[1]}</div>`);
+      const r = el('div', 'r', mx, VERT ? `<div class="np"><div class="n">${m[0]}</div><div class="p">${m[1]}</div></div>` : `<div class="n">${m[0]}</div><div class="p">${m[1]}</div>`);
       cells[i] = m[2].map((on) => {
         const c = el('div', null, r);
         if (!on) return { dash: el('span', 'dash', c) };
@@ -348,7 +366,7 @@
       });
       return r;
     });
-    const sum = split(el('div', 'mx-sum', body, '6 个项目，<span class="g">没有一个只做一样。</span>', { top: '762px' }));
+    const sum = split(el('div', 'mx-sum', body, '6 个项目，<span class="g">没有一个只做一样。</span>', { top: V(762, 1150) + 'px' }));
     const scope = '建筑工程总承包 · 室内外装饰装修设计与施工 · 电气 · 机械 · 给排水 · 空调通风 · 通信 · 安防 · 消防 · 环保工程 · 建筑装修材料与设备供应';
     const tk = el('div', 'ticker', body);
     const tkIn = el('div', 'tk', tk, (`<b>注册经营范围 · 27 项</b>${scope}`).repeat(3));
@@ -378,13 +396,14 @@
     ];
     const rots = [-5, 3, -2.5, 4, -3, 2.5, -4];
     const prints = items.map(([img, lab, en], i) => {
-      const p = el('div', 'print', pile, `<div class="ph" style="width:276px;height:368px"><img src="${A(img)}"></div><div class="lb"><span>${lab}</span></div>`);
-      const cx = 250 + i * 237, cy = i % 2 ? 560 : 492;
-      css(p, { left: cx - 150 + 'px', top: cy - 215 + 'px' }); p._rot = rots[i];
+      const p = el('div', 'print', pile, `<div class="ph" style="width:${V(276, 220)}px;height:${V(368, 293)}px"><img src="${A(img)}"></div><div class="lb"><span>${lab}</span></div>`);
+      // landscape: one row of seven; portrait: four over three
+      const [cx, cy] = VERT ? (i < 4 ? [175 + i * 243, 600 + (i % 2) * 34] : [297 + (i - 4) * 243, 1010 + (i % 2) * 34]) : [250 + i * 237, i % 2 ? 560 : 492];
+      css(p, { left: cx - V(150, 122) + 'px', top: cy - V(215, 178) + 'px' }); p._rot = rots[i];
       el('div', null, p, en, { position: 'absolute', right: '10px', top: '22px', font: "600 12px/1 'JBMono'", letterSpacing: '.18em', color: '#fff', background: 'rgba(21,37,52,.82)', padding: '6px 8px' });
       return p;
     });
-    const hero = el('div', 'print', body, `<div class="ph" style="width:450px;height:600px"><img src="${A('qinhuai-dc-site.jpg')}"></div><div class="lb"><span>秦淮数据中心 A 区 · 项目现场</span><span>SITE</span></div>`, { left: '196px', top: '150px' });
+    const hero = el('div', 'print', body, `<div class="ph" style="width:${V(450, 600)}px;height:${V(600, 400)}px"><img src="${A('qinhuai-dc-site.jpg')}"></div><div class="lb"><span>秦淮数据中心 A 区 · 项目现场</span><span>SITE</span></div>`, { left: V(196, 72) + 'px', top: V(150, 400) + 'px' });
     const hd = el('div', 'hero-data', body, `<div class="hk">项目 · DATA CENTRE</div><div class="ht">秦淮数据中心 A 区</div>
       <div class="hr"><div class="a">占地面积</div><div class="b">6,000 ㎡</div></div>
       <div class="hr"><div class="a">施工内容</div><div class="b">水电安装 · 室内装修</div></div>
@@ -415,19 +434,20 @@
     const imgs = ['site-16', 'site-17', 'site-18', 'site-19', 'site-20', 'site-21', 'site-22', 'site-23', 'site-24', 'site-25', 'site-28', 'site-29', 'site-30', 'site-31', 'site-32', 'site-33', 'site-34', 'site-35', 'jianlin-steel-stud-partition', 'jianlin-aerial-platform', 'qinhuai-dc-site', 'zhuoyue-substation', 'roof-cooling-tower', 'chiller-units'];
     const order = imgs.map((_, i) => i); const r = rng(42); for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
     const times = TL.wallTimes();
-    const tiles = imgs.map((n, k) => { const tl = el('div', 'tile', wallIn, `<img src="${A(n + '.jpg')}">`, { left: (k % 8) * 240 + 'px', top: Math.floor(k / 8) * 360 + 'px' }); tl._t = times[order.indexOf(k)]; return tl; });
-    el('div', 'layer', wall, null, { background: 'linear-gradient(180deg, rgba(6,12,18,.72) 0%, rgba(6,12,18,0) 230px)' });
+    const tiles = imgs.map((n, k) => { const tl = el('div', 'tile', wallIn, `<img src="${A(n + '.jpg')}">`, { left: V((k % 8) * 240, (k % 4) * 270) + 'px', top: V(Math.floor(k / 8) * 360, Math.floor(k / 4) * 320) + 'px' }); tl._t = times[order.indexOf(k)]; return tl; });
+    el('div', 'layer', wall, null, { background: `linear-gradient(180deg, rgba(6,12,18,.72) 0%, rgba(6,12,18,0) ${V(230, 420)}px)` });
     const dim = el('div', 'dim', wall);
-    const wcap = el('div', 'wcap', wall, `<div class="a">你不在的时候，现场是这个样子。</div><div class="b">片中所有工地画面 · 均来自顺泰项目现场</div>`);
+    const wcap = el('div', 'wcap', wall, `<div class="a">你不在的时候，${V('', '<br>')}现场是这个样子。</div><div class="b">片中所有工地画面 · 均来自顺泰项目现场</div>`);
     const wa = split(wcap.querySelector('.a')), wb = wcap.querySelector('.b');
     const cmp = el('div', 'layer', body);
     const mkPrint = (img, w, h, lab, en, left, top) => el('div', 'print', cmp, `<div class="ph" style="width:${w}px;height:${h}px"><img src="${A(img)}"></div><div class="lb"><span>${lab}</span><span>${en}</span></div>`, { left: left + 'px', top: top + 'px' });
-    const pR = mkPrint('hanxing-office-render.jpg', 620, 426, '瀚兴项目 · 办公楼', 'RENDER', 168, 214);
-    const pA = mkPrint('lucky-factory-completed.jpg', 560, 315, '幸运科技项目 · 厂房', 'AS BUILT', 872, 176);
-    const pB = mkPrint('jiawen-facade-completed.jpg', 300, 533, '加文项目 · 厂房', 'AS BUILT', 1488, 150);
-    const sR = el('div', 'stamp grey', cmp, '<div class="zh">效果图</div><div class="en">RENDERING</div>', { left: '520px', top: '250px' });
-    const sA = el('div', 'stamp', cmp, '<div class="zh">完工实景</div><div class="en">AS BUILT</div>', { left: '1160px', top: '420px' });
-    const sB = el('div', 'stamp', cmp, '<div class="zh">完工实景</div><div class="en">AS BUILT</div>', { left: '1520px', top: '205px' });
+    const pR = mkPrint('hanxing-office-render.jpg', ...V([620, 426], [560, 385]), '瀚兴项目 · 办公楼', 'RENDER', ...V([168, 214], [72, 400]));
+    const pA = mkPrint('lucky-factory-completed.jpg', 560, 315, '幸运科技项目 · 厂房', 'AS BUILT', ...V([872, 176], [110, 905]));
+    const pB = mkPrint('jiawen-facade-completed.jpg', ...V([300, 533], [270, 480]), '加文项目 · 厂房', 'AS BUILT', ...V([1488, 150], [720, 420]));
+    const at = (x, y) => ({ left: x + 'px', top: y + 'px' });
+    const sR = el('div', 'stamp grey', cmp, '<div class="zh">效果图</div><div class="en">RENDERING</div>', at(...V([520, 250], [360, 440])));
+    const sA = el('div', 'stamp', cmp, '<div class="zh">完工实景</div><div class="en">AS BUILT</div>', at(...V([1160, 420], [420, 1140])));
+    const sB = el('div', 'stamp', cmp, '<div class="zh">完工实景</div><div class="en">AS BUILT</div>', at(...V([1520, 205], [735, 450])));
     [sA, sB].forEach((s) => s.querySelector('.zh').style.letterSpacing = '.06em');
     const cap = el('div', 'c5-cap', cmp, '效果图，我们<b>标明是效果图</b>。完工了的，给你看<b>实景</b>。');
     const drop = (e, t0, lt, rot) => { const d = E.out3(P(lt, t0, t0 + 0.35)); css(e, { opacity: d, transform: `rotate(${lerp(rot + 7, rot, d)}deg) translateY(${(1 - d) * -60}px) scale(${lerp(1.14, 1, d)})` }); };
@@ -451,26 +471,28 @@
   // ================================================================ TWIST 100–115
   const tw = scene('twist', TL.S.twist[0], TL.S.twist[1], updTwist);
   const twWrap = el('div', 'layer', tw);
-  const twSmall = el('div', 'center-stack t-small', twWrap, '五个担心 · 全部回答完了', { top: '520px' });
-  const twBig = split(el('div', 'center-stack t-big', twWrap, '为什么，还不是 100%？', { top: '590px' }));
-  const twMid = split(el('div', 'center-stack t-mid', twWrap, '我们不会跟你说——', { top: '500px' }));
-  const twQuote = split(el('div', 'center-stack t-quote', twWrap, '“交给我们，你什么都不用管”', { top: '580px' }));
-  const twNote = split(el('div', 'center-stack t-note', twWrap, '这话，不实在。', { top: '760px' }));
-  const bb = el('div', null, twWrap, null, { top: '430px' }); bb.id = 'bigbar';
+  const twSmall = el('div', 'center-stack t-small', twWrap, '五个担心 · 全部回答完了', { top: V(520, 830) + 'px' });
+  const twBig = split(el('div', 'center-stack t-big', twWrap, `为什么，${V('', '<br>')}还不是 100%？`, { top: V(590, 900) + 'px' }));
+  const twMid = split(el('div', 'center-stack t-mid', twWrap, '我们不会跟你说——', { top: V(500, 830) + 'px' }));
+  const twQuote = split(el('div', 'center-stack t-quote', twWrap, `“交给我们，${V('', '<br>')}你什么都不用管”`, { top: V(580, 910) + 'px' }));
+  const twNote = split(el('div', 'center-stack t-note', twWrap, '这话，不实在。', { top: V(760, 1170) + 'px' }));
+  const BBW = V(1400, 936), B20 = (BBW - 8) * 0.2 + 8; // bar width; where the 80% segment starts
+  const bb = el('div', null, twWrap, null, { top: V(430, 760) + 'px' }); bb.id = 'bigbar';
   const bars = el('div', 'bars', bb);
   const s20 = el('div', 'seg s20', bars), s80 = el('div', 'seg s80', bars);
   const L20 = el('div', 'lab', bb, `<div class="p">20%</div><div class="w">施工</div>`, { left: '0px' });
-  const L80 = el('div', 'lab', bb, `<div class="p" style="color:#c2a189">80%</div><div class="w">留给你的工厂</div>`, { left: '286px' });
+  const L80 = el('div', 'lab', bb, `<div class="p" style="color:#c2a189">80%</div><div class="w">留给你的工厂</div>`, { left: B20 + 'px' });
   const sub20 = el('div', 'sub', bb, '拍板 · 验收 · 付款<br>这些，还得你来。', { left: '0px' });
-  const its = el('div', 'items', bb, null, { left: '286px' });
+  const its = el('div', 'items', bb, null, { left: V(B20, 250) + 'px' });
   const itemEls = ['BOI 审批', '工作证 · 签证', '设备清关', '招工培训', '客户验厂', '订单交期', '投产'].map((x) => el('span', null, its, x));
-  const twBack = el('div', 'center-stack back', twWrap, '剩下 <span class="g">80%</span> 的额度，和足够的时间，<br>都还给你。', { top: '660px' });
+  const twBack = el('div', 'center-stack back', twWrap, V('剩下 <span class="g">80%</span> 的额度，和足够的时间，<br>都还给你。', '剩下 <span class="g">80%</span> 的额度，<br>和足够的时间，<br>都还给你。'), { top: V(660, 900) + 'px' });
   split(twBack);
   function updTwist(lt, t) {
     F.hudTheme = 'dark'; F.hudLow = false;
     // the meter flies to centre stage
     const m = E.io3(P(lt, 0.0, 0.9));
-    F.hudXform = { x: lerp(0, 960 - 1662, m), y: lerp(0, 330 - 97, m), s: lerp(1, 2.3, m) };
+    const [hx, hy] = V([1662, 97], [826, 245]), [tx, ty] = V([960, 330], [540, 640]); // meter centre → stage spot
+    F.hudXform = { x: lerp(0, tx - hx, m), y: lerp(0, ty - hy, m), s: lerp(1, 2.3, m) };
     F.hudOpacity = 1 - E.smooth(P(lt, 8.0, 8.4));
     twSmall.style.opacity = E.smooth(P(lt, 0.6, 1.0)) * (1 - E.smooth(P(lt, 4.1, 4.5)));
     reveal(twBig, lt, TL.TW.why - TL.S.twist[0], { stagger: 0.06, dur: 0.6, blur: 10 });
@@ -484,7 +506,7 @@
     // 20 / 80
     const sp = TL.TW.split - TL.S.twist[0];
     show(bb, lt > sp - 0.1);
-    const w20 = (1400 - 8) * 0.2, w80 = (1400 - 8) * 0.8;
+    const w20 = (BBW - 8) * 0.2, w80 = (BBW - 8) * 0.8;
     s20.style.width = w20 * E.io3(P(lt, sp, sp + 0.5)) + 'px';
     s80.style.width = w80 * E.io3(P(lt, sp + 0.3, sp + 1.0)) + 'px';
     slideIn(L20, lt, sp + 0.35, { dy: 16 }); slideIn(L80, lt, sp + 0.85, { dy: 16 });
@@ -500,24 +522,24 @@
   // ================================================================ END 115–130
   const end = scene('end', TL.S.end[0], TL.S.end[1], updEnd);
   const slogan = el('div', 'layer', end);
-  const es1 = split(el('div', 'center-stack s1', slogan, '在泰国，', { top: '330px' }));
-  const es2 = split(el('div', 'center-stack s2', slogan, '找<span class="g">中国人自己的</span>施工队。', { top: '432px' }));
+  const es1 = split(el('div', 'center-stack s1', slogan, '在泰国，', { top: V(330, 720) + 'px' }));
+  const es2 = split(el('div', 'center-stack s2', slogan, `找<span class="g">中国人自己的</span>${V('', '<br>')}施工队。`, { top: V(432, 820) + 'px' }));
   const card = el('div', 'layer', end);
-  const logo = el('img', 'logo', card, null, { top: '352px', marginLeft: '-280px' }); logo.src = A('logo-transparent.png');
-  const names = el('div', 'center-stack names', card, `顺泰建筑工程有限公司 &nbsp;·&nbsp; CHUN THAI CONSTRUCTION ENGINEERING CO., LTD.<br><span class="th">บริษัท ชุนไท่ คอนสตรัคชั่น เอ็นจิเนียริ่ง จำกัด</span>`, { top: '548px' });
+  const logo = el('img', 'logo', card, null, { top: V(352, 640) + 'px', marginLeft: V(-280, -260) + 'px' }); logo.src = A('logo-transparent.png');
+  const names = el('div', 'center-stack names', card, `顺泰建筑工程有限公司 ${V('&nbsp;·&nbsp;', '<br>')} CHUN THAI CONSTRUCTION ENGINEERING CO., LTD.<br><span class="th">บริษัท ชุนไท่ คอนสตรัคชั่น เอ็นจิเนียริ่ง จำกัด</span>`, { top: V(548, 830) + 'px' });
   const contact = el('div', 'center-stack contact', card, `
     <div><div class="k">电话 · TEL</div><div class="v">062 401 3588<small>（李）</small></div></div>
     <div><div class="k">微信 · WECHAT</div><div class="v">ligon888888</div></div>
-    <div><div class="k">LINE</div><div class="v">612989001</div></div>`, { top: '690px' });
-  const addr = el('div', 'center-stack addr', card, '泰国罗勇府 Pluak Daeng 县 Mabyangporn 镇 998/103 Moo 4', { top: '818px' });
-  const foot = el('div', 'center-stack foot', card, 'DBD 注册号 0215569009025 &nbsp;·&nbsp; 片中项目规模与金额以合同及结算文件为准', { top: '1012px' });
+    <div><div class="k">LINE</div><div class="v">612989001</div></div>`, { top: V(690, 990) + 'px' });
+  const addr = el('div', 'center-stack addr', card, '泰国罗勇府 Pluak Daeng 县 Mabyangporn 镇 998/103 Moo 4', { top: V(818, 1280) + 'px' });
+  const foot = el('div', 'center-stack foot', card, `DBD 注册号 0215569009025 ${V('&nbsp;·&nbsp;', '<br>')} 片中项目规模与金额以合同及结算文件为准`, { top: V(1012, 1350) + 'px' });
   function updEnd(lt, t) {
     F.hudOpacity = 0;
     reveal(es1, lt, 0.3, { stagger: 0.08, dur: 0.7, blur: 10 });
     reveal(es2, lt, 0.95, { stagger: 0.07, dur: 0.75, blur: 12 });
     const lg = TL.END.logo - TL.S.end[0];
     const up = E.io3(P(lt, lg - 0.35, lg + 0.55));
-    css(slogan, { transform: `translateY(${-200 * up}px) scale(${lerp(1, 0.62, up)})`, transformOrigin: '50% 300px' });
+    css(slogan, { transform: `translateY(${V(-200, -380) * up}px) scale(${lerp(1, 0.62, up)})`, transformOrigin: `50% ${V(300, 720)}px` });
     slideIn(logo, lt, lg + 0.2, { dy: 18, dur: 0.8 });
     names.style.opacity = E.smooth(P(lt, lg + 0.7, lg + 1.2));
     slideIn(contact, lt, lg + 1.1, { dy: 16 });
@@ -580,8 +602,12 @@
     strikeI.style.width = (m1.querySelector('.strike').offsetWidth + 12) + 'px';
     CH.forEach((c) => {
       // measure the answer at rest (no transforms) and park the stamp after it
-      const w = c._ans.scrollWidth;
-      css(c._stamp, { left: Math.min(1560, 160 + w + 70) + 'px', top: '868px' });
+      if (!VERT) { const w = c._ans.scrollWidth; css(c._stamp, { left: Math.min(1560, 160 + w + 70) + 'px', top: '868px' }); return; }
+      // portrait: after the last character, on the answer's last line
+      // (on a second line it sits a little lower, so it never touches a longer first line)
+      const last = c._ans._chars[c._ans._chars.length - 1];
+      const ax = c._ans.offsetLeft, ay = c._ans.offsetTop;
+      css(c._stamp, { left: Math.min(W - 72 - 250, ax + last.offsetLeft + last.offsetWidth + 56) + 'px', top: ay + last.offsetTop + (last.offsetTop > 10 ? 8 : -18) + 'px' });
     });
     scenes.forEach((s) => (s.el.style.display = 'none'));
     renderFrame(0);

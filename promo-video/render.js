@@ -1,6 +1,7 @@
 // Render the film: N headless-Chromium workers each draw a slice of frames (window.renderFrame(t))
 // and pipe PNGs into their own ffmpeg; the slices are joined and muxed with out/music.wav.
-//   node render.js [--workers 4] [--from 0] [--to 130] [--out out/film.mp4] [--crf 20]
+//   node render.js [--vertical] [--workers 4] [--from 0] [--to 130] [--out out/film.mp4] [--crf 20]
+//   --vertical renders the portrait 9:16 cut (film/vertical.html, 1080x1920) to out/film-vertical.mp4
 const { chromium } = require('playwright');
 const { spawn, execFileSync } = require('child_process');
 const fs = require('fs');
@@ -9,9 +10,10 @@ const TL = require('./film/timeline.js');
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
 const WORKERS = +arg('workers', 4), FROM = +arg('from', 0), TO = +arg('to', TL.DURATION), CRF = arg('crf', '20');
-const OUT = path.resolve(__dirname, arg('out', 'out/film.mp4'));
-const TMP = path.resolve(__dirname, 'out', 'segments');
-const W = 1920, H = 1080, FPS = TL.FPS;
+const VERT = process.argv.includes('--vertical');
+const OUT = path.resolve(__dirname, arg('out', VERT ? 'out/film-vertical.mp4' : 'out/film.mp4'));
+const TMP = path.resolve(__dirname, 'out', VERT ? 'segments-v' : 'segments');
+const [W, H] = VERT ? [1080, 1920] : [1920, 1080], FPS = TL.FPS;
 const F0 = Math.round(FROM * FPS), F1 = Math.round(TO * FPS);
 
 async function worker(k, f0, f1, browser) {
@@ -22,7 +24,7 @@ async function worker(k, f0, f1, browser) {
   const done = new Promise((res, rej) => ff.on('close', (c) => (c ? rej(new Error('ffmpeg ' + c)) : res(file))));
   const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
   page.on('pageerror', (e) => console.log(`[w${k}] pageerror`, e.message));
-  await page.goto('file://' + path.resolve(__dirname, 'film', 'index.html'));
+  await page.goto('file://' + path.resolve(__dirname, 'film', VERT ? 'vertical.html' : 'index.html'));
   await page.evaluate(() => window.filmReady);
   const t0 = Date.now();
   for (let f = f0; f < f1; f++) {

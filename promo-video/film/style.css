@@ -211,3 +211,96 @@ section { display:none; }
 #end .contact .v small { font:400 22px/1 var(--sans); color:rgba(242,240,236,.7); margin-left:6px; }
 #end .addr { font:400 21px/1 var(--sans); color:rgba(242,240,236,.55); letter-spacing:.04em; }
 #end .foot { font:400 15px/1 var(--mono); color:rgba(242,240,236,.36); letter-spacing:.1em; }
+
+/* =====================================================================
+   Portrait 9:16 cut (vertical.html → <html class="v">), 1080×1920.
+   Kept clear of the strips short-video apps cover: ~180px at the top,
+   ~360px at the bottom and the button column on the right.
+   ===================================================================== */
+html.v, html.v body, html.v #stage { width:1080px; height:1920px; }
+html.v .paper { background-size:1080px 1920px; }
+html.v #bg-night { background:radial-gradient(760px 1200px at 50% 50%, #13222f 0%, #0b151e 55%, #070d13 100%); }
+html.v #vignette { background:radial-gradient(820px 1300px at 50% 50%, transparent 58%, rgba(0,0,0,.42) 100%); }
+html.v #hud { top:200px; right:60px; }
+
+/* open */
+html.v #open .clock { left:72px; top:196px; }
+html.v #open .box { left:60px; top:1000px; width:960px; }
+html.v #open .hist { left:110px; width:860px; }
+html.v #open .flurry { font-size:24px; }
+
+/* title / manifesto */
+html.v #title .en { font-size:18px; line-height:1.9; }
+html.v #manifesto .m1 { font-size:62px; }
+html.v #manifesto .m2 { font-size:94px; }
+
+/* chapters */
+html.v .fear .num { right:auto; left:24px; top:170px; font-size:520px; }
+html.v .fear .tag { left:72px; top:720px; }
+html.v .fear .quote { left:66px; top:800px; width:950px; font-size:80px; }
+html.v .fear .q-search { left:76px; }
+html.v .sheet .head { left:72px; top:330px; }
+html.v .answer { left:72px; top:1396px; font-size:64px; line-height:1.25; }
+html.v .answer-rule { left:72px; top:1360px; width:936px; }
+
+/* C1 */
+html.v .viewer { left:72px; top:410px; width:936px; height:520px; }
+html.v .callouts { left:72px; top:950px; width:936px; }
+html.v .co { padding:18px 0; }
+html.v .co .v { margin-top:14px; font-size:64px; }
+html.v .co .s { margin-top:12px; }
+html.v .co .grid { margin-top:14px; }
+html.v .co .big { font-size:28px; }
+
+/* C2 */
+html.v .lang-row { left:72px; width:936px; flex-direction:column; align-items:flex-start; gap:14px; }
+html.v .lang-row .lk { width:auto; }
+html.v .lang-row.zh .lv { font-size:80px; }
+html.v .lang-row.th .lv { font-size:46px; line-height:1.45; }
+html.v .lang-row.en .lv { font-size:50px; line-height:1.25; }
+html.v .lang-cap { left:72px; }
+html.v .roster { left:72px; top:1000px; width:936px; display:grid; grid-template-columns:1fr 1fr; column-gap:56px; }
+html.v .roster .rh { grid-column:1 / -1; }
+html.v .roster .rr { padding:13px 0 11px; }
+html.v .roster .rr .n { font-size:32px; }
+html.v .c2-cap { left:72px; top:1268px; font-size:28px; }
+
+/* C3 */
+html.v .mx { left:72px; top:420px; width:936px; }
+html.v .mx .hd, html.v .mx .r { grid-template-columns:456px 160px 160px 160px; }
+html.v .mx .hd div:nth-child(2), html.v .mx .r > div:nth-child(2) { text-align:center; }
+html.v .mx .hd { font-size:15px; letter-spacing:.14em; }
+html.v .mx .r { height:108px; }
+html.v .mx .r .n { font-size:34px; }
+html.v .mx .r .p { margin-top:10px; font-size:17px; }
+html.v .mx-sum { left:72px; font-size:48px; }
+html.v .ticker { top:1250px; }
+
+/* C4 */
+html.v .print .lb { font-size:15px; }
+html.v .hero-data { left:72px; top:910px; width:936px; }
+html.v .hero-data .ht { margin-top:14px; font-size:60px; }
+html.v .hero-data .hr { padding:15px 0 13px; }
+html.v .hero-data .hr:first-of-type { margin-top:22px; }
+html.v .hero-data .hc { margin-top:20px; font-size:28px; }
+
+/* C5 */
+html.v .wall .tile { width:270px; height:320px; }
+html.v .wall .wcap { top:800px; }
+html.v .wall .wcap .a { font-size:80px; }
+html.v .c5-cap { left:72px; top:1300px; font-size:29px; }
+
+/* twist */
+html.v #twist .t-big { font-size:100px; }
+html.v #twist .t-quote { font-size:84px; }
+html.v #bigbar { left:72px; width:936px; }
+html.v #bigbar .items { width:686px; }
+html.v #twist .back { font-size:76px; }
+
+/* end */
+html.v #end .s1 { font-size:72px; }
+html.v #end .s2 { font-size:116px; }
+html.v #end .logo { width:520px; }
+html.v #end .contact { flex-direction:column; align-items:center; gap:28px; }
+html.v #end .contact div { text-align:center; }
+html.v #end .foot { line-height:1.9; }
