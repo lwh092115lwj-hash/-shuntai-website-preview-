@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>凝固的音乐 · Frozen Music</title>
+    <script src="assets/lib/gsap.min.js"></script>
+    <style>
+
+@font-face { font-family: 'FM Serif'; src: url('assets/fonts/NotoSerifSC-900.woff2') format('woff2'); font-weight: 900; font-display: block; }
+@font-face { font-family: 'FM Serif'; src: url('assets/fonts/NotoSerifSC-500.woff2') format('woff2'); font-weight: 500; font-display: block; }
+@font-face { font-family: 'FM Sans'; src: url('assets/fonts/Archivo-var-latin.woff2') format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: block; }
+
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #ECE5D8; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+      #ground { position: absolute; inset: 0; background: #ECE5D8; }
+      #grain { position: absolute; inset: 0; z-index: 50; pointer-events: none; background-image: url('assets/img/grain.png');
+               background-size: 512px 512px; mix-blend-mode: soft-light; opacity: 0.34; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="74" data-width="1920" data-height="1080">
+      <div id="ground"></div>
+      <div id="intro" data-composition-id="intro" data-composition-src="compositions/intro.html" data-start="0" data-duration="8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="rhythm" data-composition-id="rhythm" data-composition-src="compositions/rhythm.html" data-start="8" data-duration="8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="scale" data-composition-id="scale" data-composition-src="compositions/scale.html" data-start="16" data-duration="8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="montage" data-composition-id="montage" data-composition-src="compositions/montage.html" data-start="24" data-duration="8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="light" data-composition-id="light" data-composition-src="compositions/light.html" data-start="32" data-duration="4" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="harmony" data-composition-id="harmony" data-composition-src="compositions/harmony.html" data-start="36" data-duration="16" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="nocturne" data-composition-id="nocturne" data-composition-src="compositions/nocturne.html" data-start="52" data-duration="8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="finale" data-composition-id="finale" data-composition-src="compositions/finale.html" data-start="60" data-duration="8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="outro" data-composition-id="outro" data-composition-src="compositions/outro.html" data-start="68" data-duration="6" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="grain" class="clip" data-start="0" data-duration="74" data-track-index="2" data-track-kind="graphics" data-layout-ignore></div>
+      <audio id="score" class="clip" src="assets/audio/score.m4a" data-start="0" data-duration="74" data-track-index="10" data-volume="1"></audio>
+      <audio id="sfx-whip" class="clip" src="assets/audio/whoosh.mp3" data-start="7.5" data-duration="0.57" data-track-index="11" data-volume="0.55"></audio>
+      <audio id="sfx-dive" class="clip" src="assets/audio/whoosh.mp3" data-start="23.42" data-duration="0.57" data-track-index="11" data-volume="0.45"></audio>
+      <audio id="sfx-zoom" class="clip" src="assets/audio/whoosh.mp3" data-start="51.48" data-duration="0.57" data-track-index="11" data-volume="0.4"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      // paper grain: a new offset every 2 frames (stepped, so every frame is a pure function of time)
+      tl.fromTo('#grain', { backgroundPosition: '0px 0px' },
+        { backgroundPosition: '-374070px -234210px', duration: 74, ease: 'steps(1110)' }, 0);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

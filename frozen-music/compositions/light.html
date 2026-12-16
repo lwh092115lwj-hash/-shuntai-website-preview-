@@ -1,0 +1,54 @@
+<template>
+  <style>
+
+@font-face { font-family: 'FM Serif'; src: url('assets/fonts/NotoSerifSC-900.woff2') format('woff2'); font-weight: 900; font-display: block; }
+@font-face { font-family: 'FM Serif'; src: url('assets/fonts/NotoSerifSC-500.woff2') format('woff2'); font-weight: 500; font-display: block; }
+@font-face { font-family: 'FM Sans'; src: url('assets/fonts/Archivo-var-latin.woff2') format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: block; }
+
+
+.fm-glyph { display: inline-block; font-family: 'FM Serif', serif; font-weight: 900; line-height: 1; }
+.fm-label { position: absolute; font-family: 'FM Sans', sans-serif; font-stretch: 125%; font-weight: 500; font-size: 28px;
+            letter-spacing: 0.38em; text-transform: uppercase; line-height: 1; white-space: nowrap; }
+.fm-title { position: absolute; white-space: nowrap; line-height: 1; }
+.fm-svg { position: absolute; left: 0; top: 0; overflow: visible; }
+
+    #root { position: absolute; inset: 0; overflow: hidden; background: #2A2421; }
+
+  </style>
+  <div id="root" data-composition-id="light" data-width="1920" data-height="1080">
+<svg id="lt-svg" class="fm-svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<rect x="0" y="0" width="1920" height="1080" fill="#2A2421" />
+<rect x="0" y="840" width="1920" height="240" fill="#211B18" />
+<rect x="0" y="836" width="1920" height="6" fill="#342B27" />
+<rect x="860" y="0" width="200" height="70" fill="#A9CCE0" />
+<rect x="0" y="0" width="860" height="70" fill="#17120F" />
+<rect x="1060" y="0" width="860" height="70" fill="#17120F" />
+<g id="lt-lightg">
+<polygon id="lt-beam" points="860,70 1060,70 1360,905 1080,905" fill="#F4EFE6" opacity="0.10"/>
+<ellipse id="lt-pool" cx="1220" cy="905" rx="250" ry="58" fill="#F4EFE6"/>
+</g>
+</svg>
+<div id="lt-title" class="fm-title" style="left:300px;top:330px;font-size:230px;color:#ECE5D8"><span id="lt-g0" class="fm-glyph" style="opacity:0">光</span></div><div id="lt-label" class="fm-label" style="left:570px;top:498px;color:#ECE5D8;opacity:0">Light</div>
+  </div>
+  <script>
+  (function () {
+
+  const glyphIn = (tl, sel, t, stagger) => tl.fromTo(sel, { opacity: 0, filter: 'blur(10px)' },
+      { opacity: 1, filter: 'blur(0px)', duration: 0.14, ease: 'power2.out', stagger: stagger || 0.08 }, t);
+  const blurOut = (tl, sel, t, stagger) => tl.to(sel, { opacity: 0, filter: 'blur(8px)', duration: 0.18,
+      ease: 'power2.in', stagger: stagger || 0.04 }, t);
+
+    const tl = gsap.timeline({ paused: true });
+
+    glyphIn(tl, '#lt-g0', 0.5);
+    glyphIn(tl, '#lt-label', 0.66);
+    tl.fromTo('#lt-lightg', { x: 0 }, { x: -46, duration: 3.0, ease: 'none' }, 0);
+    blurOut(tl, ['#lt-g0', '#lt-label'], 2.85);
+    // the pool of light becomes the next world
+    tl.to('#lt-beam', { opacity: 0, duration: 0.5, ease: 'power1.in' }, 3.0);
+    tl.fromTo('#lt-pool', { scale: 1, svgOrigin: '1220 905' }, { scale: 20, duration: 1.0, ease: 'power3.in' }, 3.0);
+
+    window.__timelines["light"] = tl;
+  })();
+  </script>
+</template>

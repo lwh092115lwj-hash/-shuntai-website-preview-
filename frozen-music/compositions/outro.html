@@ -1,0 +1,48 @@
+<template>
+  <style>
+
+@font-face { font-family: 'FM Serif'; src: url('assets/fonts/NotoSerifSC-900.woff2') format('woff2'); font-weight: 900; font-display: block; }
+@font-face { font-family: 'FM Serif'; src: url('assets/fonts/NotoSerifSC-500.woff2') format('woff2'); font-weight: 500; font-display: block; }
+@font-face { font-family: 'FM Sans'; src: url('assets/fonts/Archivo-var-latin.woff2') format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: block; }
+
+
+.fm-glyph { display: inline-block; font-family: 'FM Serif', serif; font-weight: 900; line-height: 1; }
+.fm-label { position: absolute; font-family: 'FM Sans', sans-serif; font-stretch: 125%; font-weight: 500; font-size: 28px;
+            letter-spacing: 0.38em; text-transform: uppercase; line-height: 1; white-space: nowrap; }
+.fm-title { position: absolute; white-space: nowrap; line-height: 1; }
+.fm-svg { position: absolute; left: 0; top: 0; overflow: visible; }
+
+    #root { position: absolute; inset: 0; overflow: hidden; background: #ECE5D8; }
+
+    .ot-q { display: inline-block; opacity: 0; }
+    #ot-quote { position: absolute; left: 360px; top: 404px; font-family: 'FM Serif', serif; font-weight: 500; font-size: 92px;
+                letter-spacing: 0.06em; line-height: 1; color: #1E1A17; white-space: nowrap; }
+
+  </style>
+  <div id="root" data-composition-id="outro" data-width="1920" data-height="1080">
+<svg id="ot-svg" class="fm-svg" width="1920" height="1080" viewBox="0 0 1920 1080"><rect id="ot-line" x="40" y="538" width="1840" height="4" fill="#1E1A17"/><circle id="ot-dot" cx="1560" cy="540" r="15" fill="#E8452C" /></svg><div id="ot-quote"><span id="ot-q0" class="ot-q">建</span><span id="ot-q1" class="ot-q">筑</span><span id="ot-q2" class="ot-q">，</span><span id="ot-q3" class="ot-q">是</span><span id="ot-q4" class="ot-q">凝</span><span id="ot-q5" class="ot-q">固</span><span id="ot-q6" class="ot-q">的</span><span id="ot-q7" class="ot-q">音</span><span id="ot-q8" class="ot-q">乐</span><span id="ot-q9" class="ot-q">。</span></div><div id="ot-en" class="fm-label" style="left:360px;top:584px;color:#1E1A17;opacity:0">Architecture is frozen music</div><div id="ot-by" class="fm-label" style="left:360px;top:632px;color:#6F6458;opacity:0">— J. W. von Goethe, 1829</div>
+  </div>
+  <script>
+  (function () {
+
+  const glyphIn = (tl, sel, t, stagger) => tl.fromTo(sel, { opacity: 0, filter: 'blur(10px)' },
+      { opacity: 1, filter: 'blur(0px)', duration: 0.14, ease: 'power2.out', stagger: stagger || 0.08 }, t);
+  const blurOut = (tl, sel, t, stagger) => tl.to(sel, { opacity: 0, filter: 'blur(8px)', duration: 0.18,
+      ease: 'power2.in', stagger: stagger || 0.04 }, t);
+
+    const tl = gsap.timeline({ paused: true });
+
+    // the folded frames become one line, which settles to its length; the dot lands on the tonic
+    tl.fromTo('#ot-line', { attr: { x: 40, width: 1840 } }, { attr: { x: 360, width: 1200 }, duration: 0.7, ease: 'power3.out' }, 0);
+    tl.fromTo('#ot-dot', { scale: 1.7, svgOrigin: '1560 540' }, { scale: 1, duration: 0.35, ease: 'expo.out' }, 0);
+    tl.fromTo('.ot-q', { opacity: 0, color: '#BDB09C' }, { opacity: 1, color: '#1E1A17', duration: 0.4, ease: 'power2.out', stagger: 0.09 }, 0.4);
+    glyphIn(tl, '#ot-en', 1.6);
+    glyphIn(tl, '#ot-by', 1.78);
+    // 73.0: the words leave, the line returns into the dot
+    blurOut(tl, ['.ot-q', '#ot-en', '#ot-by'], 4.95, 0.025);
+    tl.to('#ot-line', { attr: { x: 1560, width: 0 }, duration: 0.6, ease: 'power2.inOut' }, 5.0);
+
+    window.__timelines["outro"] = tl;
+  })();
+  </script>
+</template>

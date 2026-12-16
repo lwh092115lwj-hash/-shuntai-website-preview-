@@ -1,0 +1,72 @@
+<template>
+  <style>
+
+@font-face { font-family: 'FM Serif'; src: url('assets/fonts/NotoSerifSC-900.woff2') format('woff2'); font-weight: 900; font-display: block; }
+@font-face { font-family: 'FM Serif'; src: url('assets/fonts/NotoSerifSC-500.woff2') format('woff2'); font-weight: 500; font-display: block; }
+@font-face { font-family: 'FM Sans'; src: url('assets/fonts/Archivo-var-latin.woff2') format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: block; }
+
+
+.fm-glyph { display: inline-block; font-family: 'FM Serif', serif; font-weight: 900; line-height: 1; }
+.fm-label { position: absolute; font-family: 'FM Sans', sans-serif; font-stretch: 125%; font-weight: 500; font-size: 28px;
+            letter-spacing: 0.38em; text-transform: uppercase; line-height: 1; white-space: nowrap; }
+.fm-title { position: absolute; white-space: nowrap; line-height: 1; }
+.fm-svg { position: absolute; left: 0; top: 0; overflow: visible; }
+
+    #root { position: absolute; inset: 0; overflow: hidden; background: #ECE5D8; }
+
+  </style>
+  <div id="root" data-composition-id="intro" data-width="1920" data-height="1080">
+<svg id="in-svg" class="fm-svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs><filter id="in-whip" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur id="in-whipblur" stdDeviation="0 0"/></filter></defs>
+<rect id="in-bg" x="0" y="0" width="1920" height="1080" fill="#ECE5D8" />
+<rect id="in-sky" x="0" y="0" width="1920" height="700" fill="#A9CCE0" />
+<rect id="in-rosa" x="0" y="700" width="1920" height="380" fill="#E0607E" />
+<g id="in-pen">
+<path id="in-line" d="M200 700 H1720" stroke="#1E1A17" stroke-width="4" fill="none" pathLength="100" stroke-dasharray="100 100" stroke-dashoffset="88"/>
+<circle id="in-dot" cx="382.4" cy="700" r="15" fill="#E8452C" />
+</g>
+<g id="in-blurwrap" filter="url(#in-whip)">
+<g id="in-world"><g id="in-wA"><rect x="690" y="700" width="130" height="380" fill="#B8455F" /><path d="M820 360 H1380 V1080 H820 Z M1110 440 V1000 H1150 V440 Z" fill="#E3A73F" fill-rule="evenodd"/><rect x="1128" y="440" width="22" height="560" fill="#B47A22" /><rect x="820" y="360" width="54" height="720" fill="#B47A22" /></g><g id="in-wB"><rect x="1430" y="700" width="130" height="380" fill="#B8455F" /><rect x="1560" y="560" width="500" height="520" fill="#C4572E" /><rect x="1560" y="560" width="54" height="520" fill="#8E3A1E" /></g><g id="in-wC"><rect x="2170" y="700" width="130" height="380" fill="#B8455F" /><path d="M2300 250 H3100 V1080 H2300 Z M2600 480 V720 H2840 V480 Z" fill="#F4EFE6" fill-rule="evenodd"/><rect x="2818" y="480" width="22" height="240" fill="#D6CCBB" /><rect x="2300" y="250" width="54" height="830" fill="#D6CCBB" /></g><g id="in-wD"><rect x="3170" y="700" width="130" height="380" fill="#B8455F" /><rect x="3300" y="330" width="550" height="750" fill="#E0607E" /><rect x="3300" y="330" width="54" height="750" fill="#B8455F" /></g><g id="in-wE"><rect x="3920" y="700" width="130" height="380" fill="#B8455F" /><rect x="4050" y="450" width="800" height="630" fill="#E3A73F" /><rect x="4050" y="450" width="54" height="630" fill="#B47A22" /></g></g>
+<g id="in-near"><rect x="1250" y="960" width="640" height="120" fill="#F4EFE6" /><rect x="1250" y="960" width="40" height="120" fill="#D6CCBB" /><rect x="3600" y="900" width="700" height="180" fill="#F4EFE6" /><rect x="3600" y="900" width="44" height="180" fill="#D6CCBB" /><rect x="5600" y="940" width="900" height="140" fill="#F4EFE6" /><rect x="5600" y="940" width="44" height="140" fill="#D6CCBB" /></g>
+</g>
+</svg>
+<div id="in-title" class="fm-title" style="left:200px;top:432px;font-size:230px;color:#1E1A17"><span id="in-g0" class="fm-glyph" style="opacity:0">线</span></div><div id="in-label" class="fm-label" style="left:470px;top:600px;color:#1E1A17;opacity:0">Line</div>
+  </div>
+  <script>
+  (function () {
+
+  const glyphIn = (tl, sel, t, stagger) => tl.fromTo(sel, { opacity: 0, filter: 'blur(10px)' },
+      { opacity: 1, filter: 'blur(0px)', duration: 0.14, ease: 'power2.out', stagger: stagger || 0.08 }, t);
+  const blurOut = (tl, sel, t, stagger) => tl.to(sel, { opacity: 0, filter: 'blur(8px)', duration: 0.18,
+      ease: 'power2.in', stagger: stagger || 0.04 }, t);
+
+    const tl = gsap.timeline({ paused: true });
+
+    // the dot draws the line (one ease for both so the tip stays on the dot)
+    tl.fromTo('#in-line', { strokeDashoffset: 88 }, { strokeDashoffset: 0, duration: 1.9, ease: 'power2.inOut' }, 0);
+    tl.fromTo('#in-dot', { attr: { cx: 382.4, cy: 700, r: 15 } }, { attr: { cx: 1720 }, duration: 1.9, ease: 'power2.inOut' }, 0);
+    tl.fromTo('#in-pen', { scale: 4.2, svgOrigin: '382.4 700' }, { scale: 1, duration: 1.8, ease: 'power3.out' }, 0);
+    // title lands on the downbeat of bar 2
+    glyphIn(tl, '#in-g0', 2.0);
+    glyphIn(tl, '#in-label', 2.12);
+    // the dot rises: it is the sun
+    tl.to('#in-dot', { attr: { cx: 1500, cy: 300, r: 60 }, duration: 1.0, ease: 'power2.inOut' }, 2.4);
+    // the line becomes the top of a wall, then the sky arrives
+    tl.fromTo('#in-rosa', { scaleY: 0, transformOrigin: '50% 0%' }, { scaleY: 1, duration: 0.45, ease: 'expo.out' }, 2.98);
+    tl.fromTo('#in-sky', { scaleY: 0, transformOrigin: '50% 100%' }, { scaleY: 1, duration: 0.5, ease: 'expo.out' }, 3.48);
+    tl.to('#in-line', { opacity: 0, duration: 0.3, ease: 'power1.out' }, 3.6);
+    blurOut(tl, ['#in-g0', '#in-label'], 3.7);
+    // bar 3: the first walls rise out of the line on the beat, one per note
+    tl.fromTo('#in-wA', { scaleY: 0, transformOrigin: '50% 100%' }, { scaleY: 1, duration: 0.55, ease: 'expo.out' }, 3.98);
+    tl.fromTo('#in-wB', { scaleY: 0, transformOrigin: '50% 100%' }, { scaleY: 1, duration: 0.55, ease: 'expo.out' }, 4.98);
+    tl.fromTo('#in-near', { scaleY: 0, transformOrigin: '50% 100%' }, { scaleY: 1, duration: 0.45, ease: 'expo.out' }, 5.48);
+    // camera trucks along the walls and whips into the next chapter
+    tl.fromTo('#in-world', { x: 0 }, { x: -2600, duration: 4.0, ease: 'power2.in' }, 4.0);
+    tl.fromTo('#in-near', { x: 0 }, { x: -4160, duration: 4.0, ease: 'power2.in' }, 4.0);
+    tl.to('#in-dot', { attr: { cx: 1110 }, duration: 4.0, ease: 'power2.in' }, 4.0);
+    tl.fromTo('#in-whipblur', { attr: { stdDeviation: '0 0' } }, { attr: { stdDeviation: '26 0' }, duration: 0.45, ease: 'power3.in' }, 7.55);
+
+    window.__timelines["intro"] = tl;
+  })();
+  </script>
+</template>

@@ -1,0 +1,7 @@
+.hyperframes/
+node_modules/
+assets/audio/score.wav
+__pycache__/
+*.pyc
+renders/frozen-music.mp4
+renders/frozen-music-share.mp4
