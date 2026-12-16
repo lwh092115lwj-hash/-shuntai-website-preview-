@@ -1,0 +1,9 @@
+node_modules/
+film/out/
+film/public/sat.mp4
+film/public/sat_part*.mp4
+*.wav
+music/stems_wav/
+assets/photos/*.jpg
+assets/fonts/NotoSerifSC*.ttf
+assets/fonts/
