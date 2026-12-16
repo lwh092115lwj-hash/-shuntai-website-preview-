@@ -1,0 +1,61 @@
+<template>
+  <style>
+    @font-face { font-family: 'NSC'; src: url('assets/fonts/NotoSerifSC-sub.woff2') format('woff2'); font-weight: 200 900; font-display: block; }
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: 'NSC', serif; }
+    .ground { position: absolute; inset: 0; background-size: cover; background-position: center; }
+    .glyph { position: absolute; top: 150px; width: 800px; height: 800px; overflow: visible; }
+    .sub { position: absolute; left: 0; right: 0; top: 944px; text-align: center; font-weight: 600; font-size: 36px; letter-spacing: 0.08em; line-height: 1.3; }
+    .vert { position: absolute; writing-mode: vertical-rl; line-height: 1; }
+
+    #s4-paper { clip-path: inset(0px 1920px 0px 0px); }
+    #s4-photo { position: absolute; inset: 0; width: 1920px; height: 1080px; object-fit: cover; object-position: 50% 45%; mix-blend-mode: multiply; opacity: 0; }
+    #s4-place { left: 1318px; top: 236px; font-size: 48px; font-weight: 600; color: #1d1915; letter-spacing: 0.22em; }
+    #s4-seal { position: absolute; left: 1300px; top: 640px; width: 92px; height: 176px; background: #b5352a; color: #f3ece0; display: flex; flex-direction: column; align-items: center; justify-content: center; font-weight: 900; font-size: 64px; line-height: 1.05; opacity: 0; }
+    #s4-credit { position: absolute; left: 96px; top: 1016px; font-size: 22px; color: rgba(29,25,21,0.78); letter-spacing: 0.04em; opacity: 0; }
+  </style>
+  <div data-hf-id="hf-lcoq" id="root" data-composition-id="s4" data-width="1920" data-height="1080" data-duration="6.0">
+    <div data-hf-id="hf-x1gx" id="s4-lac" class="ground" style="background-image:url(assets/img/lacquer.png)"></div>
+    <div data-hf-id="hf-lrws" id="s4-paper" class="ground" style="background-image:url(assets/img/paper.png)">
+      <img data-color-grading="{&quot;preset&quot;:null,&quot;intensity&quot;:1,&quot;adjust&quot;:{&quot;exposure&quot;:0.05,&quot;contrast&quot;:0.06,&quot;highlights&quot;:0,&quot;shadows&quot;:0,&quot;whites&quot;:0,&quot;blacks&quot;:0,&quot;temperature&quot;:0.18,&quot;tint&quot;:0,&quot;vibrance&quot;:0,&quot;saturation&quot;:-0.55},&quot;details&quot;:{&quot;vignette&quot;:0,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-50cq" id="s4-photo" src="assets/img/poyang-lake-birds.jpg" alt="鄱阳湖上的候鸟">
+    </div>
+    <svg data-hf-id="hf-30au" width="0" height="0" style="position:absolute" aria-hidden="true"><defs data-hf-id="hf-mh0t">
+  <filter data-hf-id="hf-wtt1" id="s4-rough" x="-10%" y="-10%" width="120%" height="120%">
+    <feturbulence data-hf-id="hf-smj7" type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="4" result="n" />
+    <fedisplacementmap data-hf-id="hf-um1r" in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G" result="d" />
+    <fegaussianblur data-hf-id="hf-rs3g" in="d" stdDeviation="1.1" result="b" />
+    <femerge data-hf-id="hf-zn2o"><femergenode data-hf-id="hf-jge3" in="b" /><femergenode data-hf-id="hf-wqkd" in="d" /></femerge>
+  </filter>
+  <filter data-hf-id="hf-if1p" id="s4-rs" x="-5%" y="-5%" width="110%" height="110%">
+    <feturbulence data-hf-id="hf-ofme" type="fractalNoise" baseFrequency="0.09" numOctaves="2" seed="9" result="n" />
+    <fedisplacementmap data-hf-id="hf-g98d" in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" />
+  </filter></defs></svg>
+    <svg data-hf-id="hf-5225" id="s4-left" class="glyph" viewBox="0 0 1024 1024" style="left:420px;color:#b5352a"><g data-hf-id="hf-radq" filter="url(#s4-rough)"><g data-hf-id="hf-ish6" transform="translate(0,900) scale(1,-1)"><path data-hf-id="hf-ihhm" id="s4-l-o0" d="M 248 573 Q 326 720 327 721 Q 326 725 325 728 Q 319 740 290 759 Q 263 774 245 772 Q 227 769 237 748 Q 252 724 244 701 Q 222 625 182 551 Q 145 481 92 402 Q 83 392 81 385 Q 80 375 92 378 Q 135 391 232 547 L 248 573 Z" fill="currentColor" /><path data-hf-id="hf-whau" id="s4-l-o1" d="M 232 547 Q 251 544 342 570 Q 352 574 355 570 Q 359 569 355 559 Q 330 487 313 452 Q 307 439 306 432 Q 305 422 317 428 Q 329 435 382 505 Q 416 550 449 575 Q 465 587 453 599 Q 438 609 400 627 Q 391 630 325 601 Q 262 577 248 573 C 219 564 202 547 232 547 Z" fill="currentColor" /><path data-hf-id="hf-z2po" id="s4-l-o2" d="M 288 386 Q 292 399 285 410 Q 263 432 243 443 Q 227 450 217 446 Q 207 440 215 426 Q 254 323 216 177 Q 206 149 179 117 Q 167 102 173 81 Q 182 56 194 44 Q 206 37 217 52 Q 233 77 370 186 Q 388 198 392 206 Q 396 216 386 216 Q 368 215 273 164 Q 264 158 263 167 Q 278 267 282 344 Q 283 368 288 386 Z" fill="currentColor" /></g></g></svg>
+    <svg data-hf-id="hf-h49l" id="s4-right" class="glyph" viewBox="0 0 1024 1024" style="left:872px;color:#e8e0d0"><g data-hf-id="hf-8spe" filter="url(#s4-rough)"><g data-hf-id="hf-ms1a" transform="translate(0,900) scale(1,-1)"><path data-hf-id="hf-y70u" id="s4-r-o3" d="M 639 610 Q 762 671 765 675 Q 771 684 765 690 Q 756 700 729 699 Q 708 699 618 646 L 585 630 Q 546 612 500 596 Q 469 583 496 573 Q 538 564 601 593 Q 602 594 604 594 L 639 610 Z" fill="currentColor" /><path data-hf-id="hf-tw6r" id="s4-r-o4" d="M 686 484 Q 788 382 858 378 Q 879 381 873 407 Q 866 432 867 546 Q 867 556 862 557 Q 858 557 855 547 Q 845 520 834 495 Q 821 461 808 462 Q 784 461 725 508 L 694 539 Q 673 560 639 610 L 618 646 Q 579 721 588 777 Q 589 793 556 808 Q 522 823 513 818 Q 503 814 509 799 Q 531 780 542 741 Q 560 680 585 630 L 604 594 Q 629 554 661 513 L 686 484 Z" fill="currentColor" /><path data-hf-id="hf-ov79" id="s4-r-o5" d="M 725 508 Q 776 548 806 559 Q 816 563 817 575 Q 818 585 804 611 Q 791 633 777 638 Q 762 642 762 624 Q 762 600 748 587 Q 723 562 694 539 L 661 513 Q 651 507 643 501 Q 588 465 518 428 Q 508 424 504 420 Q 498 413 509 411 Q 548 407 686 484 L 725 508 Z" fill="currentColor" /><path data-hf-id="hf-i2ma" id="s4-r-o6" d="M 651 325 Q 657 328 757 348 Q 767 348 775 361 Q 775 373 752 382 Q 713 398 637 369 Q 624 366 610 360 Q 574 348 450 321 Q 422 315 445 300 Q 481 276 510 286 L 549 298 Q 577 308 613 316 L 651 325 Z" fill="currentColor" /><path data-hf-id="hf-mbcc" id="s4-r-o7" d="M 510 286 Q 522 183 396 55 Q 381 42 363 23 Q 357 16 363 14 Q 387 8 455 65 Q 518 119 559 226 Q 566 244 576 262 Q 582 269 577 278 Q 571 287 549 298 C 523 312 508 316 510 286 Z" fill="currentColor" /><path data-hf-id="hf-0m7r" id="s4-r-o8" d="M 613 316 Q 613 315 615 312 Q 634 276 630 224 Q 626 109 633 86 Q 640 58 660 42 Q 700 11 851 12 Q 918 13 945 28 Q 973 44 961 74 Q 943 120 931 202 Q 928 218 921 222 Q 914 226 911 207 Q 898 107 884 87 Q 863 65 773 60 Q 724 60 702 68 Q 683 77 679 89 Q 672 111 674 167 Q 678 228 692 257 Q 704 287 685 302 Q 666 317 651 325 C 626 341 601 343 613 316 Z" fill="currentColor" /></g></g></svg>
+    <div data-hf-id="hf-i4og" id="s4-place" class="vert"><span data-hf-id="hf-4881" class="ch" id="s4-p0">江</span><span data-hf-id="hf-cis6" class="ch" id="s4-p1">西</span><span data-hf-id="hf-xwv2" class="ch" id="s4-p2"> </span><span data-hf-id="hf-p8rs" class="ch" id="s4-p3">·</span><span data-hf-id="hf-5t34" class="ch" id="s4-p4"> </span><span data-hf-id="hf-hdpk" class="ch" id="s4-p5">鄱</span><span data-hf-id="hf-m1kb" class="ch" id="s4-p6">阳</span></div>
+    <div data-hf-id="hf-js4a" id="s4-seal"><span data-hf-id="hf-5at1">饶</span><span data-hf-id="hf-mrn1">州</span></div>
+    <div data-hf-id="hf-2ziu" id="s4-credit" data-layout-ignore="">图：Alastair Rae，CC BY-SA 2.0 · 曲：姜夔《暗香》</div>
+    <div data-hf-id="hf-w226" id="s4-subL" class="clip sub" data-start="0.35" data-duration="2.65" data-track-index="5" style="color:#1d1915;left:0;right:auto;width:960px;"><span data-hf-id="hf-czd1" id="s4-subL-t">左边是烟火，</span></div>
+    <div data-hf-id="hf-2vns" id="s4-subR" class="clip sub" data-start="1.55" data-duration="1.45" data-track-index="5" style="color:#e8e0d0;left:960px;right:auto;width:960px;"><span data-hf-id="hf-4wi0" id="s4-subR-t">右边是风骨。</span></div>
+    <div data-hf-id="hf-8lz1" id="s4-sub8" class="clip sub" data-start="3.2" data-duration="1.75" data-track-index="5" style="color:#1d1915;"><span data-hf-id="hf-aqas" id="s4-sub8-t">这，就是饶。</span></div>
+  </div>
+  <script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#s4-paper", {clipPath: "inset(0px 1920px 0px 0px)"}, {clipPath: "inset(0px 960px 0px 0px)", duration: 0.95, ease: "expo.out"}, 0.0);
+  tl.fromTo("#s4-left", {x: -700}, {x: 0, duration: 0.95, ease: "expo.out"}, 0.0);
+  tl.to("#s4-paper", {clipPath: "inset(0px 0px 0px 0px)", duration: 0.75, ease: "power3.inOut"}, 2.95);
+  tl.fromTo("#s4-right", {x: 0, color: "#e8e0d0"}, {x: -452, color: "#1d1915", duration: 0.75, ease: "power3.inOut"}, 2.95);
+  tl.fromTo("#s4-photo", {opacity: 0}, {opacity: 0.42, duration: 0.9, ease: "power1.out"}, 3.4);
+  tl.fromTo("#s4-credit", {opacity: 0}, {opacity: 1, duration: 0.4}, 3.5);
+  tl.set("#s4-seal", {opacity: 1, scale: 1.14}, 4.23);
+  tl.set("#s4-seal", {scale: 1}, 4.3);
+  tl.fromTo("#s4-place .ch", {opacity: 0, filter: "blur(6px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.07, ease: "power2.out"}, 3.7);
+  tl.fromTo("#s4-subL-t", {opacity: 0, filter: "blur(6px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out"}, 0.35);
+  tl.to("#s4-subL-t", {opacity: 0, filter: "blur(6px)", duration: 0.16, ease: "power2.in"}, 2.8);
+  tl.fromTo("#s4-subR-t", {opacity: 0, filter: "blur(6px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out"}, 1.55);
+  tl.to("#s4-subR-t", {opacity: 0, filter: "blur(6px)", duration: 0.16, ease: "power2.in"}, 2.8);
+  tl.fromTo("#s4-sub8-t", {opacity: 0, filter: "blur(6px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out"}, 3.2);
+  tl.to("#s4-sub8-t", {opacity: 0, filter: "blur(6px)", duration: 0.16, ease: "power2.in"}, 4.75);
+
+  window.__timelines["s4"] = tl;
+  </script>
+</template>

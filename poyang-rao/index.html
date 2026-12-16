@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>饶 · 30 秒样片</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #ece5d6; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="30" data-width="1920" data-height="1080">
+      <div id="s1" data-composition-id="s1" data-composition-src="compositions/s1.html" data-start="0" data-duration="7.6" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s2" data-composition-id="s2" data-composition-src="compositions/s2.html" data-start="7.6" data-duration="7.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s3" data-composition-id="s3" data-composition-src="compositions/s3.html" data-start="15.4" data-duration="8.6" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="s4" data-composition-id="s4" data-composition-src="compositions/s4.html" data-start="24.0" data-duration="6.0" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <audio id="music" class="clip" src="assets/audio/music-anxiang.wav" data-start="0" data-duration="30" data-track-index="10" data-volume="1" data-automation="{&quot;version&quot;: 1, &quot;lanes&quot;: [{&quot;target&quot;: &quot;volume&quot;, &quot;points&quot;: [{&quot;t&quot;: 0, &quot;v&quot;: 0.95}, {&quot;t&quot;: 0.75, &quot;v&quot;: 0.95}, {&quot;t&quot;: 1.0, &quot;v&quot;: 0.5}, {&quot;t&quot;: 3.05, &quot;v&quot;: 0.5}, {&quot;t&quot;: 3.4, &quot;v&quot;: 0.95}, {&quot;t&quot;: 3.75, &quot;v&quot;: 0.95}, {&quot;t&quot;: 4.0, &quot;v&quot;: 0.5}, {&quot;t&quot;: 6.49, &quot;v&quot;: 0.5}, {&quot;t&quot;: 6.84, &quot;v&quot;: 0.95}, {&quot;t&quot;: 7.75, &quot;v&quot;: 0.95}, {&quot;t&quot;: 8.0, &quot;v&quot;: 0.5}, {&quot;t&quot;: 9.79, &quot;v&quot;: 0.5}, {&quot;t&quot;: 10.14, &quot;v&quot;: 0.95}, {&quot;t&quot;: 9.75, &quot;v&quot;: 0.95}, {&quot;t&quot;: 10.0, &quot;v&quot;: 0.5}, {&quot;t&quot;: 12.91, &quot;v&quot;: 0.5}, {&quot;t&quot;: 13.26, &quot;v&quot;: 0.95}, {&quot;t&quot;: 15.75, &quot;v&quot;: 0.95}, {&quot;t&quot;: 16.0, &quot;v&quot;: 0.5}, {&quot;t&quot;: 17.84, &quot;v&quot;: 0.5}, {&quot;t&quot;: 18.19, &quot;v&quot;: 0.95}, {&quot;t&quot;: 17.95, &quot;v&quot;: 0.95}, {&quot;t&quot;: 18.2, &quot;v&quot;: 0.5}, {&quot;t&quot;: 21.52, &quot;v&quot;: 0.5}, {&quot;t&quot;: 21.87, &quot;v&quot;: 0.95}, {&quot;t&quot;: 24.05, &quot;v&quot;: 0.95}, {&quot;t&quot;: 24.3, &quot;v&quot;: 0.5}, {&quot;t&quot;: 27.0, &quot;v&quot;: 0.5}, {&quot;t&quot;: 27.35, &quot;v&quot;: 0.95}, {&quot;t&quot;: 26.95, &quot;v&quot;: 0.95}, {&quot;t&quot;: 27.2, &quot;v&quot;: 0.5}, {&quot;t&quot;: 28.76, &quot;v&quot;: 0.5}, {&quot;t&quot;: 29.11, &quot;v&quot;: 0.95}]}]}"></audio>
+      <audio id="vo1" class="clip" src="assets/audio/vo-1.wav" data-start="1.0" data-duration="2.15" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo2" class="clip" src="assets/audio/vo-2.wav" data-start="4.0" data-duration="2.59" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo3" class="clip" src="assets/audio/vo-3.wav" data-start="8.0" data-duration="1.89" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo4" class="clip" src="assets/audio/vo-4.wav" data-start="10.0" data-duration="3.01" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo5" class="clip" src="assets/audio/vo-5.wav" data-start="16.0" data-duration="1.94" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo6" class="clip" src="assets/audio/vo-6.wav" data-start="18.2" data-duration="3.42" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo7" class="clip" src="assets/audio/vo-7.wav" data-start="24.3" data-duration="2.8" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo8" class="clip" src="assets/audio/vo-8.wav" data-start="27.2" data-duration="1.66" data-track-index="11" data-volume="1"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
