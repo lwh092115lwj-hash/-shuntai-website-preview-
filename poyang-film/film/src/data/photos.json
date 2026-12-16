@@ -115,5 +115,86 @@
   "author": "b3x88xjwrdusjs9",
   "login": "b3x88xjwrdusjs9",
   "url": "https://www.inaturalist.org/photos/763337516"
+ },
+ "crane_pair": {
+  "w": 2048,
+  "h": 1540,
+  "taxon": "Grus grus",
+  "license": "CC-BY-NC",
+  "author": "小铖/Smalltown",
+  "login": "smalltown_huang",
+  "url": "https://www.inaturalist.org/photos/463169776"
+ },
+ "swan_flight": {
+  "w": 2048,
+  "h": 1535,
+  "taxon": "Cygnus columbianus",
+  "license": "CC-BY-NC",
+  "author": "小铖/Smalltown",
+  "login": "smalltown_huang",
+  "url": "https://www.inaturalist.org/photos/463275405"
+ },
+ "siberian_pair": {
+  "w": 2048,
+  "h": 1366,
+  "taxon": "Leucogeranus leucogeranus",
+  "license": "CC-BY-NC",
+  "author": "Logan Fu",
+  "login": "manfu",
+  "url": "https://www.inaturalist.org/photos/619175115"
+ },
+ "siberian_flock_ground": {
+  "w": 2048,
+  "h": 1365,
+  "taxon": "Leucogeranus leucogeranus",
+  "license": "CC-BY-NC",
+  "author": "桃子",
+  "login": "tausher",
+  "url": "https://www.inaturalist.org/photos/468033451"
+ },
+ "spoonbill_trio": {
+  "w": 2048,
+  "h": 1365,
+  "taxon": "Platalea leucorodia",
+  "license": "CC-BY-NC",
+  "author": "冰鹡鸰",
+  "login": "bingjl",
+  "url": "https://www.inaturalist.org/photos/457257074"
+ },
+ "avocet_flock": {
+  "w": 2048,
+  "h": 1536,
+  "taxon": "Recurvirostra avosetta",
+  "license": "CC-BY-NC",
+  "author": "小铖/Smalltown",
+  "login": "smalltown_huang",
+  "url": "https://www.inaturalist.org/photos/457709721"
+ },
+ "swan_goose_flight": {
+  "w": 2048,
+  "h": 1152,
+  "taxon": "Anser cygnoides",
+  "license": "CC-BY-NC",
+  "author": "Logan Fu",
+  "login": "manfu",
+  "url": "https://www.inaturalist.org/photos/619175096"
+ },
+ "birdwatchers": {
+  "w": 2048,
+  "h": 1536,
+  "taxon": "Cygnus columbianus",
+  "license": "CC-BY-NC",
+  "author": "vasiliipavlov",
+  "login": "vasiliipavlov",
+  "url": "https://www.inaturalist.org/photos/560337475"
+ },
+ "siberian_takeoff": {
+  "w": 2048,
+  "h": 1536,
+  "taxon": "Leucogeranus leucogeranus",
+  "license": "CC-BY-NC",
+  "author": "小铖/Smalltown",
+  "login": "smalltown_huang",
+  "url": "https://www.inaturalist.org/photos/462885499"
  }
 }

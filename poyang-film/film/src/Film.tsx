@@ -15,7 +15,9 @@ import {
   INK,
   POEM_INK,
   POEM_OPEN,
+  RETURN_NOTE,
   SIBERIAN_NOTE,
+  WINTER_NOTE,
   Shot,
   TITLE,
 } from "./copy";
@@ -116,7 +118,7 @@ const Prologue: React.FC<{ t: number }> = ({ t }) => {
 };
 
 const InkPoem: React.FC<{ t: number }> = ({ t }) => {
-  const n = windowed(t, POEM_INK.at + 2.6, POEM_INK.out, 1.2, 0.9);
+  const n = windowed(t, POEM_INK.noteAt, POEM_INK.noteOut, 1.0, 0.8);
   return (
     <>
       <VerticalCols
@@ -390,10 +392,10 @@ export const Film: React.FC = () => {
           shot={s}
           t={t}
           dissolve={i === 0 ? 1.6 : 1.4}
-          scrim={0.42}
+          scrim={s.scrim ?? 0.42}
         />
       ))}
-      <Photo shot={FLOCK} t={t} dissolve={1.4} fadeOut={1.4} />
+      <Photo shot={FLOCK} t={t} dissolve={1.4} fadeOut={1.4} scrim={0.75} />
 
       {/* ---------------- words ---------------- */}
       <Prologue t={t} />
@@ -412,14 +414,22 @@ export const Film: React.FC = () => {
         />
       ))}
       <Caption
-        cap={{ ...SIBERIAN_NOTE, pos: "bottom" }}
+        cap={SIBERIAN_NOTE}
+        t={t}
+        align="right"
+        size={38}
+        backing={0.42}
+      />
+      <Caption
+        cap={WINTER_NOTE}
         t={t}
         align="right"
         size={38}
         backing={0.42}
       />
       <InkPoem t={t} />
-      <Caption cap={HARMONY} t={t} size={40} />
+      <Caption cap={HARMONY} t={t} size={40} backing={0.3} />
+      <Caption cap={RETURN_NOTE} t={t} size={40} backing={0.55} />
       {CHAPTERS.map((c) => (
         <Chapter key={c.num} t={t} {...c} />
       ))}

@@ -98,11 +98,22 @@ export const Caption: React.FC<{
   align?: "left" | "right";
   size?: number;
   backing?: number;
-}> = ({ cap, t, align = "left", size = 44, backing = 0 }) => {
+  tone?: "light";
+}> = ({ cap, t, align = "left", size = 44, backing = 0, tone }) => {
   if (t < cap.at - 0.1 || t > cap.out + 0.1) return null;
-  const zhChars = cap.zh.join("").length;
-  const enStart = cap.at + zhChars * 0.05 + 0.35;
-  const enU = smooth((t - enStart) / 1.1);
+  const P = palette(tone);
+  // each Chinese line starts on its own cue (narration-synced) or follows the previous one
+  let acc = 0;
+  const starts = cap.zh.map((line, li) => {
+    const s = cap.lines?.[li] ?? cap.at + acc * 0.05 + li * 0.25;
+    acc += line.length;
+    return s;
+  });
+  const paired = cap.lines && cap.en.length === cap.zh.length;
+  const enStart = (i: number) =>
+    paired
+      ? starts[i] + cap.zh[i].length * 0.05 + 0.35
+      : cap.at + cap.zh.join("").length * 0.05 + 0.35;
   const pos: React.CSSProperties =
     cap.pos === "free"
       ? { position: "relative" }
@@ -113,7 +124,6 @@ export const Caption: React.FC<{
             bottom: 118,
           }
         : { left: 132, top: "50%", transform: "translateY(-50%)" };
-  let offset = 0;
   return (
     <div
       style={{
@@ -126,8 +136,7 @@ export const Caption: React.FC<{
       {backing > 0 && <Backing k={backing} />}
       <div style={{ position: "relative" }}>
         {cap.zh.map((line, li) => {
-          const s = cap.at + offset * 0.05 + li * 0.25;
-          offset += line.length;
+          const s = starts[li];
           return (
             <div
               key={li}
@@ -137,8 +146,8 @@ export const Caption: React.FC<{
                 fontSize: size,
                 letterSpacing: "0.16em",
                 lineHeight: 1.62,
-                color: C.paper,
-                textShadow,
+                color: P.fg,
+                textShadow: P.shadow,
               }}
             >
               <InkChars text={line} t={t} start={s} />
@@ -153,15 +162,24 @@ export const Caption: React.FC<{
             fontWeight: 400,
             fontSize: size * 0.6,
             lineHeight: 1.32,
-            letterSpacing: `${0.02 + (1 - enU) * 0.04}em`,
-            color: C.dim,
-            opacity: enU,
-            textShadow,
+            color: P.dim,
+            textShadow: P.shadow,
           }}
         >
-          {cap.en.map((l, i) => (
-            <div key={i}>{l}</div>
-          ))}
+          {cap.en.map((l, i) => {
+            const u = smooth((t - enStart(i)) / 1.1);
+            return (
+              <div
+                key={i}
+                style={{
+                  opacity: u,
+                  letterSpacing: `${0.02 + (1 - u) * 0.04}em`,
+                }}
+              >
+                {l}
+              </div>
+            );
+          })}
         </div>
       </div>
     </div>

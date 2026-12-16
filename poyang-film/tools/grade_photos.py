@@ -24,6 +24,19 @@ SHOTS = {
     "crane_flock": (143, "natural", {"clahe": 2.4, "sat": 0.82}),
 }
 
+# second pass (non-commercial version): CC BY-NC photos from iNaturalist, see assets/photos/selection_nc.json
+NC_SHOTS = {
+    "crane_pair": ("sky", {"exp": -0.05}),
+    "swan_flight": ("natural", {"exp": -0.03, "sat": 0.92}),
+    "siberian_pair": ("sky", {"sat": 0.72, "exp": -0.04}),
+    "siberian_flock_ground": ("natural", {"clahe": 1.3}),
+    "spoonbill_trio": ("sky", {"exp": -0.05}),
+    "avocet_flock": ("sky", {"con": 1.14, "exp": 0.02}),
+    "swan_goose_flight": ("sky", {"sat": 0.7, "exp": -0.04}),
+    "birdwatchers": ("ink", {"exp": -0.14, "con": 1.08}),
+    "siberian_takeoff": ("natural", {"sat": 0.88, "exp": -0.08}),
+}
+
 PRESETS = {
     # contrast, saturation, warm (highlights), cool (shadows), lift, exposure
     "natural": dict(con=1.10, sat=0.88, warm=0.025, cool=0.015, lift=0.035, exp=0.0),
@@ -59,8 +72,11 @@ def grade(rgb, p):
 
 meta = {}
 sel = {r["idx"]: r for r in json.load(open(os.path.join(SRC, "selection.json")))}
-for key, (idx, preset, extra) in SHOTS.items():
-    f = glob.glob(os.path.join(SRC, f"i{idx:03d}_*"))[0]
+sel_nc = json.load(open(os.path.join(SRC, "selection_nc.json")))
+jobs = [(k, os.path.join(SRC, f"i{idx:03d}_" + "*"), pr, ex, sel[idx]) for k, (idx, pr, ex) in SHOTS.items()]
+jobs += [(k, os.path.join(SRC, sel_nc[k]["file"]), pr, ex, sel_nc[k]) for k, (pr, ex) in NC_SHOTS.items()]
+for key, pattern, preset, extra, r in jobs:
+    f = glob.glob(pattern)[0]
     rgb = cv2.imread(f, cv2.IMREAD_COLOR)[:, :, ::-1].astype(np.float32) / 255.0
     p = dict(PRESETS[preset]); p.update(extra)
     out = grade(rgb, p)
@@ -69,7 +85,6 @@ for key, (idx, preset, extra) in SHOTS.items():
     if preset in ("ink", "natural"):
         out8 = cv2.fastNlMeansDenoisingColored(out8, None, 3, 3, 5, 15)
     cv2.imwrite(os.path.join(DST, key + ".jpg"), out8[:, :, ::-1], [cv2.IMWRITE_JPEG_QUALITY, 94])
-    r = sel[idx]
     meta[key] = dict(w=out8.shape[1], h=out8.shape[0], taxon=r["taxon"], license=r["license"], author=r["name"] or r["login"],
                      login=r["login"], url=f"https://www.inaturalist.org/photos/{r['photo_id']}")
     print(key, out8.shape)
