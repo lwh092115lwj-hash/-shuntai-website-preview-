@@ -314,7 +314,6 @@ export const CREDITS = {
       "Garuda1982 · Soundholder · soundbytez (CC BY) · joakgust (CC0) — freesound.org",
     ],
     ["地图 Map data", "Natural Earth"],
-    ["旁白 Narration", "微软 Edge 语音合成 · 云健"],
     ["音乐 Music", "原创配乐 Original score"],
   ],
 };

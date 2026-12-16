@@ -1,10 +1,7 @@
 """Final soundtrack: original score + synthesized ambience + real crane recordings (Freesound, see credits.json),
-placed on picture cues, with the Chinese narration (music/voiceover.py) on top and the bed ducked under it.
-Output: film/public/audio/soundtrack.wav (48 kHz, -16 LUFS, -1.2 dBFS ceiling)."""
-import json, os, subprocess, numpy as np, soundfile as sf, pyloudnorm as pyln
-from scipy.ndimage import maximum_filter1d
-from pedalboard import (Pedalboard, Reverb, HighpassFilter, LowpassFilter, Compressor,
-                        LowShelfFilter, PeakFilter)
+placed on picture cues. Output: film/public/audio/soundtrack.wav (48 kHz, -16 LUFS, -1.2 dBFS ceiling)."""
+import os, subprocess, numpy as np, soundfile as sf, pyloudnorm as pyln
+from pedalboard import Pedalboard, Reverb, HighpassFilter, LowpassFilter
 
 SR = 48000
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -76,45 +73,6 @@ for f, s0, s1, at, g, fi, fo, b in CUES:
 fo = int(3.0 * SR)
 mix[-fo:] *= np.linspace(1, 0, fo)[:, None] ** 1.5
 meter = pyln.Meter(SR)
-
-# ---------------- narration ----------------
-VO_DIR = os.path.join(A, "vo")
-VO_DUCK_DB = 7.0      # bed under the voice
-VO_OVER_BED = 9.0     # voice loudness above the ducked bed, measured over the spoken passages
-voice_chain = Pedalboard([
-    HighpassFilter(85),
-    LowShelfFilter(cutoff_frequency_hz=160, gain_db=1.5),       # a little chest
-    PeakFilter(cutoff_frequency_hz=3200, gain_db=1.2, q=0.9),   # presence
-    Compressor(threshold_db=-22, ratio=2.2, attack_ms=8, release_ms=140),
-    Reverb(room_size=0.32, damping=0.55, wet_level=0.07, dry_level=1.0, width=0.5),
-])
-vo = np.zeros_like(mix)
-for ln in json.load(open(os.path.join(VO_DIR, "vo.json")))["lines"]:
-    x = load(os.path.join(VO_DIR, ln["file"]))
-    x = voice_chain(x.T, SR).T.astype(np.float32)
-    x = x * 10 ** ((-20.0 - meter.integrated_loudness(x)) / 20)   # even level line to line
-    s = int((ln["start"] - ln["onset"]) * SR)
-    vo[s: s + len(x)] += x[: len(vo) - s]
-
-# ducking envelope: speech activity (10 ms frames), 150 ms look-ahead, hold over short gaps, slow release
-hop = SR // 100
-nf = len(vo) // hop
-e = np.sqrt((vo[: nf * hop, 0].reshape(nf, hop) ** 2).mean(1))
-act = (20 * np.log10(e + 1e-9) > -48).astype(np.float32)
-act = maximum_filter1d(act, size=91, origin=30)                 # on from 150 ms before speech, held 750 ms after
-env = np.empty_like(act); cur = 0.0
-for i, a in enumerate(act):
-    k = 0.30 if a > cur else 0.035                                 # ~30 ms attack, ~300 ms release per frame step
-    cur += (a - cur) * k
-    env[i] = cur
-env = np.interp(np.arange(len(mix)) / hop, np.arange(nf), env).astype(np.float32)
-bed = mix * (1 - (1 - 10 ** (-VO_DUCK_DB / 20)) * env)[:, None]
-
-speech = np.repeat(act > 0, hop)[: len(mix)]
-gap = meter.integrated_loudness(vo[speech]) - meter.integrated_loudness(bed[speech])
-vo *= 10 ** ((VO_OVER_BED - gap) / 20)
-print(f"voice over ducked bed: {gap:+.1f} LU -> {VO_OVER_BED:+.1f} LU")
-mix = bed + vo
 
 lufs = meter.integrated_loudness(mix)
 mix = pyln.normalize.loudness(mix, lufs, -16.0)
