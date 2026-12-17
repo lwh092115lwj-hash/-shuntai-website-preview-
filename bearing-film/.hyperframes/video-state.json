@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "db7a10d7-6028-435e-be8e-4f8466f59308",
-  "currentRevision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
+  "currentRevision": "fcf5dd57-9291-4f82-876d-c49b3791eb9a",
   "pendingChanges": false,
   "files": {
     "AGENTS.md": {
@@ -13,8 +13,8 @@
       "content": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/90/90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc"
     },
     "CREDITS.md": {
-      "hash": "6ccc6c06fedd8053c3bfe5d2b46583726e9eb0c860a86f044061ffa52297131c",
-      "content": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/6c/6ccc6c06fedd8053c3bfe5d2b46583726e9eb0c860a86f044061ffa52297131c"
+      "hash": "c15f9a0bf62dbce1ee08c25849ce1042ff86cdeebe3fa9a54575437898340318",
+      "content": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/c1/c15f9a0bf62dbce1ee08c25849ce1042ff86cdeebe3fa9a54575437898340318"
     },
     "SPEC.md": {
       "hash": "ee816551c7ebf3ef9e77a70011d58426fb6bcf5aa5ba443f2afd147c6b97f3e5",
@@ -77,8 +77,8 @@
       "content": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/1b/1bc371d2de06e8e541dd474495a723b7148009895824c0ca824b72bb588451bc"
     },
     "compositions/endcard.html": {
-      "hash": "a418ab8f2fb5e8761ef2ae6676bf4db7d2dc21e212536848fb007dc18f080483",
-      "content": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/a4/a418ab8f2fb5e8761ef2ae6676bf4db7d2dc21e212536848fb007dc18f080483"
+      "hash": "269fb438a3f2c6ab34361f55242a54b68d1b8053a35c436586ec84cab84f37a6",
+      "content": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/26/269fb438a3f2c6ab34361f55242a54b68d1b8053a35c436586ec84cab84f37a6"
     },
     "compositions/fx.html": {
       "hash": "6ab887933d5a6c305b309ccbd1988f8a8070c556f1f717ceb38de06364a9a9d4",
@@ -101,8 +101,8 @@
       "content": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/7f/7f5299cb6ddd7d68526adde7bdd96da9fcb8b68e71dd8bca93bc34e24bddb7bc"
     },
     "compositions/precision.html": {
-      "hash": "d567bf85b0e4a3d8cf2a3da75f85a8d2fba599d2f8d202849902aa1c9d8524fc",
-      "content": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/d5/d567bf85b0e4a3d8cf2a3da75f85a8d2fba599d2f8d202849902aa1c9d8524fc"
+      "hash": "e0c7663e6d340f7b29891650625a732c8d7b52f4a8c28b4e0b2be59092844727",
+      "content": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/e0/e0c7663e6d340f7b29891650625a732c8d7b52f4a8c28b4e0b2be59092844727"
     },
     "compositions/turn360.html": {
       "hash": "3583a73b8bf878ffcd4731343781e97fc171084156bde8e175a0d71c908824a3",
@@ -113,8 +113,8 @@
       "content": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
     },
     "index.html": {
-      "hash": "ecdb737d975f869b2009da76ee33422d0e0162abda48704c6679b9c2f610e65e",
-      "content": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/ec/ecdb737d975f869b2009da76ee33422d0e0162abda48704c6679b9c2f610e65e"
+      "hash": "276d9e15f51e8463f99a3714601d60d953eb33b153b68ba189d941ed37bc7735",
+      "content": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/27/276d9e15f51e8463f99a3714601d60d953eb33b153b68ba189d941ed37bc7735"
     },
     "meta.json": {
       "hash": "ef4981d6ac76fa13cef8f6b6fcbee64ef1d6bbb635ad1fbda2e504c42f165912",
@@ -197,12 +197,20 @@
       "content": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/c0/c0976a958fb44b4937432775cc462787632060fd52c358502826b4eccc00e6ca"
     },
     "assets/plate.mp4": {
-      "hash": "ce6db588e97951e2f85d4833c519d4cd5310f58d7138178b30cb020b2510258d",
-      "content": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/ce/ce6db588e97951e2f85d4833c519d4cd5310f58d7138178b30cb020b2510258d"
+      "hash": "4669d02ef1f2baf0e6df26d2f7ec3397641a6ad73be35e8c459feb6b02c03bb0",
+      "content": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/46/4669d02ef1f2baf0e6df26d2f7ec3397641a6ad73be35e8c459feb6b02c03bb0"
     },
     "src/bake/world.bundle.js": {
       "hash": "0cac7ae4843653efdbec992c863b28fda4384a4ac207ed3219c04e29fb31df51",
       "content": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/0c/0cac7ae4843653efdbec992c863b28fda4384a4ac207ed3219c04e29fb31df51"
+    },
+    "assets/audio/sfx-grinder.mp3": {
+      "hash": "0f74560b2913b5d04fdc3af5ebc1e06210159fe9f6790d6e2dad6be78c9f0f90",
+      "content": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/0f/0f74560b2913b5d04fdc3af5ebc1e06210159fe9f6790d6e2dad6be78c9f0f90"
+    },
+    "REVIEW.md": {
+      "hash": "42b38703d23542a0fcd0536cf099119ee9f7a6576af557941af88964d0872fc0",
+      "content": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/42/42b38703d23542a0fcd0536cf099119ee9f7a6576af557941af88964d0872fc0"
     }
   },
   "revisions": {
@@ -240,14 +248,166 @@
           "after": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/ee/ee816551c7ebf3ef9e77a70011d58426fb6bcf5aa5ba443f2afd147c6b97f3e5"
         }
       }
+    },
+    "e06c7908-afe9-4699-84a3-64cdf23536c4": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797489468601,
+      "endedAt": 1797489468971,
+      "files": {
+        "assets/audio/sfx-grinder.mp3": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/0f/0f74560b2913b5d04fdc3af5ebc1e06210159fe9f6790d6e2dad6be78c9f0f90"
+        },
+        "assets/plate.mp4": {
+          "before": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/ce/ce6db588e97951e2f85d4833c519d4cd5310f58d7138178b30cb020b2510258d",
+          "after": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/46/4669d02ef1f2baf0e6df26d2f7ec3397641a6ad73be35e8c459feb6b02c03bb0"
+        },
+        "compositions/precision.html": {
+          "before": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/d5/d567bf85b0e4a3d8cf2a3da75f85a8d2fba599d2f8d202849902aa1c9d8524fc",
+          "after": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/66/6601b3eba729f0a97372dc64a86db1b39a428d791d66065057c09f95140f4848"
+        },
+        "CREDITS.md": {
+          "before": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/6c/6ccc6c06fedd8053c3bfe5d2b46583726e9eb0c860a86f044061ffa52297131c",
+          "after": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/c1/c15f9a0bf62dbce1ee08c25849ce1042ff86cdeebe3fa9a54575437898340318"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/ec/ecdb737d975f869b2009da76ee33422d0e0162abda48704c6679b9c2f610e65e",
+          "after": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/27/276d9e15f51e8463f99a3714601d60d953eb33b153b68ba189d941ed37bc7735"
+        }
+      }
+    },
+    "280263ca-8398-4e49-9b07-e0ba31fba0e5": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797489481311,
+      "endedAt": 1797489481312,
+      "files": {
+        "compositions/endcard.html": {
+          "before": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/a4/a418ab8f2fb5e8761ef2ae6676bf4db7d2dc21e212536848fb007dc18f080483",
+          "after": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/26/269fb438a3f2c6ab34361f55242a54b68d1b8053a35c436586ec84cab84f37a6"
+        }
+      }
+    },
+    "5361114c-d5ce-454e-898e-7a79bdf9cfea": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797489794433,
+      "endedAt": 1797489795512,
+      "files": {
+        "compositions/precision.html": {
+          "before": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/66/6601b3eba729f0a97372dc64a86db1b39a428d791d66065057c09f95140f4848",
+          "after": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/e0/e0c7663e6d340f7b29891650625a732c8d7b52f4a8c28b4e0b2be59092844727"
+        }
+      }
+    },
+    "fcf5dd57-9291-4f82-876d-c49b3791eb9a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797489984509,
+      "endedAt": 1797489986512,
+      "files": {
+        "REVIEW.md": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/db7a10d7-6028-435e-be8e-4f8466f59308/blobs/42/42b38703d23542a0fcd0536cf099119ee9f7a6576af557941af88964d0872fc0"
+        }
+      }
     }
   },
   "checks": {
     "latest": {
-      "revision": null,
-      "id": "7dcac9d6-d0e3-4390-a364-ec3d4d35b853"
+      "revision": "5361114c-d5ce-454e-898e-7a79bdf9cfea",
+      "id": "f9662986-d003-4682-ab31-c662b5521e6e"
     },
-    "revisions": {},
+    "revisions": {
+      "e06c7908-afe9-4699-84a3-64cdf23536c4": [
+        {
+          "id": "181cea9f-fe54-4f54-9a53-176bd8493617",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797489476336,
+          "contentHash": "8d7330ef85855e1b7923ad400985e46c4528466155ef0d5e2ac5713312740b68",
+          "revision": "e06c7908-afe9-4699-84a3-64cdf23536c4",
+          "inputFingerprint": "40062d35fd6bbf9949c8b574b00356d16a7cbfc865740bc97f842b6db76e9a83",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
+        }
+      ],
+      "5361114c-d5ce-454e-898e-7a79bdf9cfea": [
+        {
+          "id": "f9662986-d003-4682-ab31-c662b5521e6e",
+          "scope": "project",
+          "report": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/checks/f9662986-d003-4682-ab31-c662b5521e6e.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797489802968,
+          "contentHash": "424ad0af515819309b2ff19824324bcbbd8c4f848c8478b39e74fb392f225ef6",
+          "revision": "5361114c-d5ce-454e-898e-7a79bdf9cfea",
+          "inputFingerprint": "d1b9d2999977ad3960e77b7531f1e2d30acad10632ce9a0f61309bfc5cb25da8",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
     "unversioned": [
       {
         "id": "7dcac9d6-d0e3-4390-a364-ec3d4d35b853",
@@ -288,15 +448,14 @@
   },
   "snapshots": {
     "latest": {
-      "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
-      "id": "85e890eb-211a-4ffd-ab91-2b669d930adc-4"
+      "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+      "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-78"
     },
     "revisions": {
       "7c4263f2-2dc0-4323-a0a4-287e81ba74e8": [
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-0",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-00-at-3.9s.png",
           "time": 3.9,
           "metadata": {
             "width": 1920,
@@ -311,12 +470,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-1",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-01-at-5.6s.png",
           "time": 5.6,
           "metadata": {
             "width": 1920,
@@ -331,12 +491,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-2",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-02-at-8.6s.png",
           "time": 8.6,
           "metadata": {
             "width": 1920,
@@ -351,12 +512,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-3",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-03-at-9.6s.png",
           "time": 9.6,
           "metadata": {
             "width": 1920,
@@ -371,12 +533,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-4",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-04-at-11.75s.png",
           "time": 11.75,
           "metadata": {
             "width": 1920,
@@ -391,12 +554,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-5",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-05-at-12.6s.png",
           "time": 12.6,
           "metadata": {
             "width": 1920,
@@ -411,12 +575,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-6",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-06-at-14.7s.png",
           "time": 14.7,
           "metadata": {
             "width": 1920,
@@ -431,12 +596,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-7",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-07-at-15.1s.png",
           "time": 15.1,
           "metadata": {
             "width": 1920,
@@ -451,12 +617,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-8",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-08-at-15.5s.png",
           "time": 15.5,
           "metadata": {
             "width": 1920,
@@ -471,12 +638,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-9",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-09-at-18.6s.png",
           "time": 18.6,
           "metadata": {
             "width": 1920,
@@ -491,12 +659,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-10",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-10-at-20.8s.png",
           "time": 20.8,
           "metadata": {
             "width": 1920,
@@ -511,12 +680,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-11",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-11-at-21.65s.png",
           "time": 21.65,
           "metadata": {
             "width": 1920,
@@ -531,12 +701,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-12",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-12-at-23.4s.png",
           "time": 23.4,
           "metadata": {
             "width": 1920,
@@ -551,12 +722,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-13",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-13-at-24.6s.png",
           "time": 24.6,
           "metadata": {
             "width": 1920,
@@ -571,12 +743,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-14",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-14-at-26.3s.png",
           "time": 26.3,
           "metadata": {
             "width": 1920,
@@ -591,12 +764,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-15",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-15-at-26.7s.png",
           "time": 26.7,
           "metadata": {
             "width": 1920,
@@ -611,12 +785,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-16",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-16-at-27.2s.png",
           "time": 27.2,
           "metadata": {
             "width": 1920,
@@ -631,12 +806,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-17",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-17-at-28.6s.png",
           "time": 28.6,
           "metadata": {
             "width": 1920,
@@ -651,12 +827,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "2955b5a7-a9bc-4708-9bcf-cc996b10af93-18",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/3c1cb413-e1a2-455b-9809-91b403ddf422/frame-18-at-30.25s.png",
           "time": 30.25,
           "metadata": {
             "width": 1920,
@@ -671,12 +848,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "85e890eb-211a-4ffd-ab91-2b669d930adc-0",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/f55b85ea-a62d-4ec2-9d8d-9f01bb60e996/frame-00-at-5.3s.png",
           "time": 5.3,
           "metadata": {
             "width": 1920,
@@ -691,12 +869,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "85e890eb-211a-4ffd-ab91-2b669d930adc-1",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/f55b85ea-a62d-4ec2-9d8d-9f01bb60e996/frame-01-at-5.5s.png",
           "time": 5.5,
           "metadata": {
             "width": 1920,
@@ -711,12 +890,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "85e890eb-211a-4ffd-ab91-2b669d930adc-2",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/f55b85ea-a62d-4ec2-9d8d-9f01bb60e996/frame-02-at-5.6s.png",
           "time": 5.6,
           "metadata": {
             "width": 1920,
@@ -731,12 +911,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "85e890eb-211a-4ffd-ab91-2b669d930adc-3",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/f55b85ea-a62d-4ec2-9d8d-9f01bb60e996/frame-03-at-5.75s.png",
           "time": 5.75,
           "metadata": {
             "width": 1920,
@@ -751,12 +932,13 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
         },
         {
           "scope": "full",
           "id": "85e890eb-211a-4ffd-ab91-2b669d930adc-4",
-          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/f55b85ea-a62d-4ec2-9d8d-9f01bb60e996/frame-04-at-30.25s.png",
           "time": 30.25,
           "metadata": {
             "width": 1920,
@@ -771,10 +953,1924 @@
           "revision": "7c4263f2-2dc0-4323-a0a4-287e81ba74e8",
           "inputFingerprint": "05161735e0a37744588bc9ab2a9f24791afeb2604db56776e0522ad485f4f8d9",
           "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "868664eb-c61f-4bbc-b15b-727cc5c3e27f"
+        }
+      ],
+      "280263ca-8398-4e49-9b07-e0ba31fba0e5": [
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-0",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-01-at-0.3s.png",
+          "time": 0.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "plate"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543647,
+          "contentHash": "3acdfc47d1b97ddc2b74f94f856c80942e1c5ee9203e847b0d74c873aabe0538",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-1",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-02-at-2.9s.png",
+          "time": 2.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "precision"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543647,
+          "contentHash": "f2f452e538d3c3c14dcfb2ed10c67ca49034114aaa0d6c5192b7cae2f0deac17",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-2",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-03-at-4.3s.png",
+          "time": 4.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "precision mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543647,
+          "contentHash": "6f749a16dd44e1c5adbc90b27dd55014d2dd099666705da25fe4f13b003fe38e",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-3",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-04-at-6.2s.png",
+          "time": 6.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "fx"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543647,
+          "contentHash": "b21dd9031893d73b6c9e7c481e5d8690c19d37036439200e9e035c0d95cd2f7c",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-4",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-05-at-8.3s.png",
+          "time": 8.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "grinding"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543647,
+          "contentHash": "2da13694b009b7866a718beedf2b98cbf610b5d4fc10f3d70f991b8d0bbb44c1",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-5",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-06-at-9.5s.png",
+          "time": 9.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "grinding mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543648,
+          "contentHash": "9ce7b6b6a839f9bd8151ec0e4e82b9ed16b012caceff78d1eb40d910f93cde7b",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-6",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-07-at-11.3s.png",
+          "time": 11.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "measuring"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543649,
+          "contentHash": "da7550bb6f920bcd7d04f0b096588c751639993b2546c3f2634aa682f6a99758",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-7",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-08-at-12.5s.png",
+          "time": 12.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "measuring mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543649,
+          "contentHash": "45356f9de5ebcf123eced217e4ab643ac2e0214ae84866fb7b0ab4b27811cafe",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-8",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-09-at-13s.png",
+          "time": 13,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "plate mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543649,
+          "contentHash": "ba32197007389d65eb7a61329784fc87d6fd02d9e88a9226e9787029aaff1aeb",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-9",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-10-at-14.3s.png",
+          "time": 14.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "assembly"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543649,
+          "contentHash": "3e4bb395bfa4edb9bd95f02e706bef84ff4303c94e0630e76a1364d0bbed8be2",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-10",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-11-at-15.1s.png",
+          "time": 15.1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "assembly mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543649,
+          "contentHash": "d500aa24422c12ba1f2a9b22a35313bf4fc142882f85969740d789832410d86f",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-11",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-12-at-17.3s.png",
+          "time": 17.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "motion"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543649,
+          "contentHash": "c673f0d27fa140299cb2b3280b6a14cb95820949b5cff29c21eb3e333acde0fc",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-12",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-13-at-18.5s.png",
+          "time": 18.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "motion mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543649,
+          "contentHash": "872378f6d61ea0b320bd2b442b2ab18ab6c28876b2a3293efeaf0552fc98ec56",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-13",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-14-at-20.3s.png",
+          "time": 20.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "turn360"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543649,
+          "contentHash": "0c0c891bd0d21a7b68f3e66d13c2a633219649f5d480618d9915c2d41bfa87eb",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-14",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-15-at-21s.png",
+          "time": 21,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "turn360 mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543652,
+          "contentHash": "40fd0bd2017eb5b4e040c9f787b48482f6b3bb60baa2f395678df2a49d66b819",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-15",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-16-at-22.3s.png",
+          "time": 22.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "hero"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543652,
+          "contentHash": "0e8d8f3094bc0b73df4baadfb35f1eadb184f93c5ef3e5395d8b4d9a981d35af",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-16",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-17-at-23.75s.png",
+          "time": 23.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "hero mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543653,
+          "contentHash": "1663c801c0b8631cee992408e1b0875808723b032205bbd4b4a9233429226ed5",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-17",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-18-at-26.3s.png",
+          "time": 26.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "endcard"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543653,
+          "contentHash": "7906fcf0396244fd120e40d79e769bd875c65bfb4f86ccd47594da948aed46af",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-18",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/beat-19-at-28.25s.png",
+          "time": 28.25,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "endcard mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543653,
+          "contentHash": "e13cd775548ca28e9709f451cef4bb8458e9ed88c0236081dddd8a94d96ea863",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-19",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-01-1-at-2.4s.png",
+          "time": 2.4,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543653,
+          "contentHash": "5ce200c2b9ba910ec87a3e790b54aba2fe6543ed37cfba12f19d410b4de48b79",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-20",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-01-2-at-2.5s.png",
+          "time": 2.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543653,
+          "contentHash": "6e3cd882e002ddf00c094f2eaf84d2051731d7d4f9a1cda5f0d7332dee2c492c",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-21",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-01-3-at-2.6s.png",
+          "time": 2.6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut plate -> precision"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543653,
+          "contentHash": "5ae296a587da81d43834a26cf2650ad9348bdb038b189c609cd5b7cf1af5393a",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-22",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-01-4-at-2.7s.png",
+          "time": 2.7,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543653,
+          "contentHash": "c1456a959386c055733efbca2c5eea6b8b002388d01a728f5560a3110c95c35d",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-23",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-01-5-at-2.8s.png",
+          "time": 2.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543654,
+          "contentHash": "5d8ad8c33570c72c0120518c0f99c6fa81f55ef34cd789c3cd6c3c70e4b482e6",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-24",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-02-1-at-5.8s.png",
+          "time": 5.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543654,
+          "contentHash": "7740b615088076e486e84db34ab9dfaefb70590ee9b6bd33659c83b249401c5e",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-25",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-02-2-at-5.9s.png",
+          "time": 5.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543654,
+          "contentHash": "d3debe2fe3a73db7f24d550281ec6cfcc7bc97ccbf44b6dd2fbfb626986bf6e9",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-26",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-02-3-at-6s.png",
+          "time": 6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut precision -> fx"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543654,
+          "contentHash": "4b7f4b31f6fbd05eb37187af3613b5d6363c7898251fee1dffb21a0b3ba046c1",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-27",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-02-4-at-6.1s.png",
+          "time": 6.1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543654,
+          "contentHash": "0fa545167098cf82f60a9dc74e15b7ea167f3bd31191df33c21643275b6ce6f6",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-28",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-02-5-at-6.2s.png",
+          "time": 6.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543655,
+          "contentHash": "b21dd9031893d73b6c9e7c481e5d8690c19d37036439200e9e035c0d95cd2f7c",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-29",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-03-1-at-6.2s.png",
+          "time": 6.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543655,
+          "contentHash": "b21dd9031893d73b6c9e7c481e5d8690c19d37036439200e9e035c0d95cd2f7c",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-30",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-03-2-at-6.3s.png",
+          "time": 6.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543655,
+          "contentHash": "54733a9e6536cdb3590304c2dbbbf23858109d3aa646822e44f1867a1ff9fc04",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-31",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-03-3-at-6.4s.png",
+          "time": 6.4,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut fx -> grinding"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543655,
+          "contentHash": "48a3cd1c7920ca884eaa16defd91a2121051ea2208f72a6c00d8dc3a4d265996",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-32",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-03-4-at-6.5s.png",
+          "time": 6.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543655,
+          "contentHash": "b8a1220b38415fe04c129d2f4ee434892fa89c3e81de2256102f36430718988c",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-33",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-03-5-at-6.6s.png",
+          "time": 6.6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543656,
+          "contentHash": "27193fc7785f6d91b97cc69d5ad185be4095b1af7bc59022ca26dfb9fb7d8d97",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-34",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-04-1-at-7.8s.png",
+          "time": 7.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543656,
+          "contentHash": "e98bf19fedb48affc2dd37e2ffe627cefaa103880b173fdb2a25e31d8459e0ee",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-35",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-04-2-at-7.9s.png",
+          "time": 7.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543656,
+          "contentHash": "7015a050e24dea4559822044257d9958ba48343cdab61a2335f5d54db72527f9",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-36",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-04-3-at-8s.png",
+          "time": 8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut plate -> grinding"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543656,
+          "contentHash": "3c1abe4e08f5a16351a26fa14e0f62af6a996fc02cab9f87fe46d3b5f7a0df98",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-37",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-04-4-at-8.1s.png",
+          "time": 8.1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543656,
+          "contentHash": "2891ccbb1e4da39fea1b18c720368368f4375291736ce0694b553ce7594edbc1",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-38",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-04-5-at-8.2s.png",
+          "time": 8.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543657,
+          "contentHash": "949b738443e064666b050cf0a2404ca8ff41b18a9edab28c30bdb52d10f9b57d",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-39",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-05-1-at-10.8s.png",
+          "time": 10.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543657,
+          "contentHash": "46edda8218cbf5b743f5383128c3ccdb46d02f18d48952bf9450d718acbbd301",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-40",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-05-2-at-10.9s.png",
+          "time": 10.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543657,
+          "contentHash": "ff019d49fc8f543e243884a9aa5b7baf7c8b051ee16419c35a651359762a1982",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-41",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-05-3-at-11s.png",
+          "time": 11,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut grinding -> measuring"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543657,
+          "contentHash": "1c6c7f9dbff6a14d55e6ebf802f7d2654f2224f818b5cef6ca73f761ce1474df",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-42",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-05-4-at-11.1s.png",
+          "time": 11.1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543657,
+          "contentHash": "f91dd32b0dada4a42392865cc7e2802822b58c9bef2daa2b84961ce7885456b6",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-43",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-05-5-at-11.2s.png",
+          "time": 11.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543658,
+          "contentHash": "8ccacfbfeaf8668e27e9f7ff657738fa3890b7767601a9dfa8f67aa1bd33b5c6",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-44",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-06-1-at-13.8s.png",
+          "time": 13.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543658,
+          "contentHash": "855b79284b60ff978f9b710e6c2f10f2a4e7823aeb2e9a68236509e46459f322",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-45",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-06-2-at-13.9s.png",
+          "time": 13.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543658,
+          "contentHash": "d32dadaf32dbb834d948f75cff6bae0ce56acb09e65028196e3e6bd0b06190b2",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-46",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-06-3-at-14s.png",
+          "time": 14,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut measuring -> assembly"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543658,
+          "contentHash": "93c055250c82dd626f68cdfe816b0f9037d6712d54026c8168abafaf91830f89",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-47",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-06-4-at-14.1s.png",
+          "time": 14.1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543658,
+          "contentHash": "2c9a4868dc9cc8379f4469da60efb33c767c8b21b40a2fb71c09f6c838674fc4",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-48",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-06-5-at-14.2s.png",
+          "time": 14.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543659,
+          "contentHash": "d761422e50718ba68fa1380c15519ae82ad6ea8daffdade1ba4ac25fcb464d40",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-49",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-07-1-at-16s.png",
+          "time": 16,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543659,
+          "contentHash": "f5abab529017fcb82c20927fd498476db92819bfb9e0e63074fdacd9f46382f6",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-50",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-07-2-at-16.1s.png",
+          "time": 16.1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543659,
+          "contentHash": "32869470dd82b80b96a12fc18f8185b3c0487db5b816962c43ad414029b03209",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-51",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-07-3-at-16.2s.png",
+          "time": 16.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut assembly -> motion"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543659,
+          "contentHash": "f0c57bbcd4de99f9604b0fae0d778a28557d559c195378d034440a089cd8d356",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-52",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-07-4-at-16.3s.png",
+          "time": 16.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543659,
+          "contentHash": "aa0feffaebe69d12ae58a51110fda2fab52c2d59e336924575964da729c4707e",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-53",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-07-5-at-16.4s.png",
+          "time": 16.4,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543660,
+          "contentHash": "439792d49d3f972d89d55e499f8b43c324e23c1ec0e2608a801de40c482e3feb",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-54",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-08-1-at-16.8s.png",
+          "time": 16.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543660,
+          "contentHash": "1e608a6874457ce9a04ad4d309b020125f9751c2a908bb9471c865008f567f66",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-55",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-08-2-at-16.9s.png",
+          "time": 16.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543660,
+          "contentHash": "f1373a406def3fb5ba821d530c575cb0f38b22cbcdb16ca4443046f3dbe10c8c",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-56",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-08-3-at-17s.png",
+          "time": 17,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut plate -> motion"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543660,
+          "contentHash": "903794392964b7c20e8caaffb78b49d61a6894401bf490026d65c8347e37c1a5",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-57",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-08-4-at-17.1s.png",
+          "time": 17.1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543661,
+          "contentHash": "0f19e8dd1327a68373ab69cade0234278cbdf0a12a318b2a95759511fab7f024",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-58",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-08-5-at-17.2s.png",
+          "time": 17.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543661,
+          "contentHash": "df5c265f67cdfc8d0b836e0807b42dc2caa1077e33571a428b85175fb45e4e05",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-59",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-09-1-at-19.8s.png",
+          "time": 19.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543661,
+          "contentHash": "3fcf38fd0474dfe89d080dddc4e784cde1f9463fb46367b02295d56e2466d2f6",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-60",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-09-2-at-19.9s.png",
+          "time": 19.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543662,
+          "contentHash": "7a780d27729df6ea0867515e6c59aa7b67ff8adb17483f3efa4a1fe62717870c",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-61",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-09-3-at-20s.png",
+          "time": 20,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut motion -> turn360"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543662,
+          "contentHash": "65eac56cd6ab3bb68ca59e3994b0ca34f4b95bc1e130fc86a535c3a0e2e2baaf",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-62",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-09-4-at-20.1s.png",
+          "time": 20.1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543662,
+          "contentHash": "497e0e5f23e38698b9870f5c3b0c4a3dc2e83a750ec7264de2689aca39f8c48a",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-63",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-09-5-at-20.2s.png",
+          "time": 20.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543662,
+          "contentHash": "90c5ee627dee4c3a96625223cd408c5de831e72b4bc4b1b847e86bd2168223f0",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-64",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-10-1-at-21.8s.png",
+          "time": 21.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543663,
+          "contentHash": "c615a7a8f6f8716ad697c8cd480ecf5ef04687003711b3aa711f530ae664e352",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-65",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-10-2-at-21.9s.png",
+          "time": 21.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543663,
+          "contentHash": "fccf734d82a14bb61cc79c5d6f45296b876ad2036d6921cea980e283a5998469",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-66",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-10-3-at-22s.png",
+          "time": 22,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut turn360 -> hero"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543663,
+          "contentHash": "ba6dcb6fcd4c37d7e39b1b9898541e78c60775ef22f8a8073307ec6c77f44596",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-67",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-10-4-at-22.1s.png",
+          "time": 22.1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543664,
+          "contentHash": "618a9ea3b21cd243fef92a55ad64a5572255bd63db4d2009baeed653d79f383e",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-68",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-10-5-at-22.2s.png",
+          "time": 22.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543664,
+          "contentHash": "1605902332b4d80b32ae7183ec47fc6fef5f80e59b7ee6c69d46f8a7cc3db54b",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-69",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-11-1-at-25.3s.png",
+          "time": 25.3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543664,
+          "contentHash": "4268796c3b6ccfa446080351a278b51bad642378f26b02a8dc90a102d39ce58f",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-70",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-11-2-at-25.4s.png",
+          "time": 25.4,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543664,
+          "contentHash": "bcffa365da4cbb3f4cffa4010dd672273078e8a3145aee5f75a40cc4499409b8",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-71",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-11-3-at-25.5s.png",
+          "time": 25.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut hero -> endcard"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543665,
+          "contentHash": "8e6ec5d14ed8b531512d01d5dfe95c125ff81ef24e46ba56f5fce323f2a26575",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-72",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-11-4-at-25.6s.png",
+          "time": 25.6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543665,
+          "contentHash": "0e9c4f19b94888a464c097f0376770790ef98cdd50d30cb6d0ec3389e012c423",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-73",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-11-5-at-25.7s.png",
+          "time": 25.7,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543665,
+          "contentHash": "ff7b130a9d2577eef608eb8decb51c137bac6e4233d82993fdc199f70d774734",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-74",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-12-1-at-25.8s.png",
+          "time": 25.8,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543665,
+          "contentHash": "6680967454aaa2566ca640803862a0c4db688fa3d87732a410e758630ce89943",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-75",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-12-2-at-25.9s.png",
+          "time": 25.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543666,
+          "contentHash": "2897c5d2345ebdb79d950557a2a6ef89b2a75a23dbf05ddd141ad0d3a8929dc2",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-76",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-12-3-at-26s.png",
+          "time": 26,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut plate -> endcard"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543666,
+          "contentHash": "c88b6153079e6e375e7378ca64abc2b2343906dbf50ad6823c84f588679a1c0d",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-77",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-12-4-at-26.1s.png",
+          "time": 26.1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543666,
+          "contentHash": "075ba2e2c81012488fc20019129ddfea5292376756aa579ec2d2943f9ab6b4d2",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "aa1729f0-4f5f-4ce1-a1cb-bfc1a053e8fa-78",
+          "image": "/home/user/-shuntai-website-preview-/bearing-film/.hyperframes/artifacts/snapshots/af539e57-be91-4e1e-adda-8af58e8d7dbf/seam-12-5-at-26.2s.png",
+          "time": 26.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797489543667,
+          "contentHash": "5463a4178aaed64ef47bb4c0667e0e74bc5dce47deab632ba1730244e020bfb2",
+          "revision": "280263ca-8398-4e49-9b07-e0ba31fba0e5",
+          "inputFingerprint": "eb930e502a847b987bff3a5c9e50879c8a4dc7041a63b2ce86bf007a2490b479",
+          "inputScope": "local-project-files",
           "attribution": "recorded-revision"
         }
       ]
     },
     "unversioned": []
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "d3c96d75-624a-4815-a7b9-a289d5b24acd",
+      "completedAt": 1797489963608,
+      "output": "/home/user/-shuntai-website-preview-/bearing-film/renders/bearing-film.mp4",
+      "status": "completed",
+      "revision": "5361114c-d5ce-454e-898e-7a79bdf9cfea"
+    },
+    "retainedRevisions": [
+      "5361114c-d5ce-454e-898e-7a79bdf9cfea",
+      "280263ca-8398-4e49-9b07-e0ba31fba0e5"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
