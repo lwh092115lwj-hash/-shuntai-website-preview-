@@ -17,6 +17,30 @@
 | SC08 收尾 | 让好品牌，被更多人看见 |
 | SC09 登机牌 | PS. 领杭员，还缺一位剪辑师吗？→ 已投递 |
 
+## 第二支：李文俊 · 自我介绍（`LiWenjunIntro`）
+
+成片：`李文俊_自我介绍.mp4`（1080×1920，30fps，约 51 秒，-14 LUFS）。
+
+概念：**简历画成一套工程图纸**。8 张图纸，每张换页都卡在小节线上（126 BPM，`src/intro/timing.ts`），
+外面是一直不变的图框和标题栏（图名 / 图号 / 张次 / 比例）。
+
+| 张次 | 内容 |
+| --- | --- |
+| 01 封面 | CAD 命令行：NEW → RECTANG → PLOT，“这不是一份简历，是一张图纸。” |
+| 02 主视图 | 证件照逐行扫描出图，尺寸线 + 标注（发量：充足 ✓），参数表 |
+| 03 性能参数 | 专业前 10%、奖学金 ×2、项目预算 ¥12 万、200+ 学生绩点数据 |
+| 04 实测报告 | 世界职业院校技能大赛 水利赛道银奖；坝体断面草图 → 拉伸凸台（示意） |
+| 05 剪辑作品 | 江西省博物馆宣传片：监视器线稿、时间线、课程作业评选第 1 名 |
+| 06 实习记录 | 顺泰建筑实习清单 + 图纸“找不同” |
+| 07 设计说明 | 图纸精确到毫米 → 剪辑精确到帧：“同一种较真，换了一把尺子。” |
+| 08 审核栏 | 标题栏 + 联系方式，“☑ 约个面试？（已经帮您勾好了）” |
+
+代码：`src/intro/`（`kit.tsx` 图纸组件，`Frame.tsx` 图框，`SheetsA/B.tsx` 各张图纸，`Intro.tsx` 编排与音效）。
+
+```bash
+npx remotion render LiWenjunIntro out/intro_raw.mp4
+```
+
 ## 常用修改
 
 - 登机牌上的乘客名字：`src/Root.tsx` 里的 `applicantName`
@@ -41,3 +65,5 @@ ffmpeg -i out/render.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11" -c:a aac 
 - 音效：Pixabay Content License
 - 字体：Noto Sans SC、站酷快乐体、站酷庆科黄油体、马善政楷书、JetBrains Mono、Anton（均为 SIL OFL）
 - 案例封面与客户 Logo 截自各品牌微信视频号主页
+- 自我介绍音乐：Des Musiques Différentes — RudySeb（Jamendo，CC BY 2.0）
+- 自我介绍字体另加 Noto Serif SC（SIL OFL）；证件照取自本人简历

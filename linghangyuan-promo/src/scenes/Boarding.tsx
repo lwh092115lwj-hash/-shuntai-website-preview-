@@ -7,7 +7,7 @@ import {C, FUN, MONO, NUM, SANS} from '../lib/theme';
 
 const CREAM = '#FFF6E8';
 const INK = '#14203A';
-const PASS_TOP = 540;
+const PASS_TOP = 520;
 
 const typed = (text: string, f: number, start: number, cps = 1.2) => {
 	const chars = Array.from(text);
@@ -97,7 +97,7 @@ export const Boarding: React.FC<{applicantName: string}> = ({applicantName}) => 
 					<div style={{padding: '36px 44px 30px'}}>
 						<div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between'}}>
 							<div>
-								<div style={{fontFamily: NUM, fontSize: 120, color: INK, lineHeight: 1}}>NOW</div>
+								<div style={{fontFamily: NUM, fontSize: 108, color: INK, lineHeight: 1}}>NOW</div>
 								<div style={{fontFamily: SANS, fontWeight: 700, fontSize: 30, color: '#7B869E'}}>出发 · 现在</div>
 							</div>
 							<div style={{flex: 1, margin: '0 30px', position: 'relative', height: 60}}>
@@ -105,19 +105,22 @@ export const Boarding: React.FC<{applicantName: string}> = ({applicantName}) => 
 								<div style={{position: 'absolute', top: 2, left: `${lerp(f, [B(3) + 6, B(5)], [0, 78], EASE_IN_OUT)}%`, fontSize: 48, lineHeight: '56px', color: C.orange}}>✈</div>
 							</div>
 							<div style={{textAlign: 'right'}}>
-								<div style={{fontFamily: NUM, fontSize: 120, color: C.orange, lineHeight: 1}}>LHY</div>
+								<div style={{fontFamily: NUM, fontSize: 108, color: C.orange, lineHeight: 1}}>LHY</div>
 								<div style={{fontFamily: SANS, fontWeight: 700, fontSize: 30, color: '#7B869E'}}>到达 · 领杭员</div>
 							</div>
 						</div>
 
-						<div style={{display: 'grid', gridTemplateColumns: '1fr 1fr', columnGap: 30, rowGap: 22, marginTop: 40}}>
+						<div style={{display: 'grid', gridTemplateColumns: '1fr 1fr', columnGap: 30, rowGap: 16, marginTop: 34}}>
 							<Field label="乘客 PASSENGER" value={applicantName} f={f} at={B(4)} big />
 							<Field label="航班 FLIGHT" value="LHY 2026" f={f} at={B(4.5)} big />
 							<Field label="座位 SEAT" value="剪辑台 01" f={f} at={B(5)} />
 							<Field label="登机口 GATE" value="星耀城 1917" f={f} at={B(5.5)} />
 						</div>
-						<div style={{marginTop: 22}}>
-							<Field label="随身行李 SKILLS" value="剪辑 · 包装 · 卡点 · 调色 · 音效" f={f} at={B(6)} />
+						<div style={{marginTop: 16}}>
+							<Field label="随身行李 SKILLS" value="剪映 · 剪辑 · 文案 · 字幕 · 配乐" f={f} at={B(6)} />
+						</div>
+						<div style={{marginTop: 16}}>
+							<Field label="飞行记录 LOG" value="江西省博物馆宣传片 · 课程评选第一" f={f} at={B(6.5)} />
 						</div>
 					</div>
 
@@ -145,8 +148,8 @@ export const Boarding: React.FC<{applicantName: string}> = ({applicantName}) => 
 				<div
 					style={{
 						position: 'absolute',
-						left: 650,
-						top: 1170,
+						left: 660,
+						top: 1300,
 						width: 320,
 						height: 320,
 						borderRadius: 999,
@@ -169,9 +172,9 @@ export const Boarding: React.FC<{applicantName: string}> = ({applicantName}) => 
 			</AbsoluteFill>
 
 			{/* sign-off + credits */}
-			<div style={{position: 'absolute', left: 80, right: 80, top: 1600, textAlign: 'center', opacity: lerp(f, [B(9), B(9) + 10], [0, 1])}}>
+			<div style={{position: 'absolute', left: 80, right: 80, top: 1622, textAlign: 'center', opacity: lerp(f, [B(9), B(9) + 10], [0, 1])}}>
 				<div style={{fontFamily: FUN, fontSize: 50, color: C.yellow}}>一份会动的简历，请查收 ✉</div>
-				<div style={{fontFamily: SANS, fontWeight: 400, fontSize: 20, color: 'rgba(255,255,255,0.55)', marginTop: 18, lineHeight: 1.5}}>
+				<div style={{fontFamily: SANS, fontWeight: 400, fontSize: 18, color: 'rgba(255,255,255,0.55)', marginTop: 14, lineHeight: 1.4}}>
 					音乐：Super Power Pop Rock — Kara Square（CC BY 3.0）
 					<br />
 					图片：钱江新城夜景 — Nat4Eben / Wikimedia Commons（CC BY-SA 4.0）· 龙羊峡卫星图 — NASA Earth Observatory / Landsat 8
