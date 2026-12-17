@@ -1,0 +1,73 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "NSC Black";
+      src: url("assets/fonts/NotoSansSC-Black-sub.woff2") format("woff2");
+      font-weight: 900;
+    }
+    @font-face {
+      font-family: "NSerif SC";
+      src: url("assets/fonts/NotoSerifSC-SemiBold-sub.woff2") format("woff2");
+      font-weight: 600;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+    }
+    #hero-block {
+      position: absolute;
+      left: 1250px;
+      top: 330px;
+    }
+    .hero-line {
+      font-family: "NSC Black", sans-serif;
+      font-weight: 900;
+      font-size: 150px;
+      line-height: 1.12;
+      letter-spacing: 0.06em;
+      color: #f4f4f2;
+      white-space: nowrap;
+      display: flex;
+      align-items: baseline;
+    }
+    #hero-dot {
+      display: inline-block;
+      width: 0.16em;
+      height: 0.16em;
+      border-radius: 50%;
+      background: var(--accent, #e10a23);
+      margin-left: 0.01em;
+    }
+    #hero-tag {
+      font-family: "NSerif SC", serif;
+      font-weight: 600;
+      font-size: 38px;
+      letter-spacing: 0.1em;
+      color: rgba(244, 244, 242, 0.84);
+      margin-top: 40px;
+      white-space: nowrap;
+    }
+  </style>
+  <div id="root" data-composition-id="hero" data-width="1920" data-height="1080" data-composition-variables='[{"id":"tagline","type":"string","label":"Tagline","default":"从一颗钢珠，到一座风场"}]'>
+    <div id="hero-block" class="clip" data-start="0" data-duration="3.5" data-track-index="0">
+      <div class="hero-line" id="hero-l1"><span id="hero-l1-text">精密</span></div>
+      <div class="hero-line" id="hero-l2"><span id="hero-l2-text">轴承</span><span id="hero-dot"></span></div>
+      <div id="hero-tag" data-var-text="tagline">从一颗钢珠，到一座风场</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // the two lines are wiped on left to right, the way the light crosses the steel (film 22.42)
+      tl.fromTo("#hero-l1", { clipPath: "inset(-10% 100% -10% 0%)", x: 26 }, { clipPath: "inset(-10% 0% -10% 0%)", x: 0, duration: 0.75, ease: "power3.out" }, 0.42);
+      tl.fromTo("#hero-l2", { clipPath: "inset(-10% 100% -10% 0%)", x: 26 }, { clipPath: "inset(-10% 0% -10% 0%)", x: 0, duration: 0.75, ease: "power3.out" }, 0.56);
+      tl.fromTo("#hero-dot", { scale: 0 }, { scale: 1, duration: 0.3, ease: "back.out(3)" }, 1.12);
+      // film 22.95: the line under it drifts in and comes into focus
+      tl.fromTo("#hero-tag", { opacity: 0, x: 34, filter: "blur(6px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 1.1, ease: "expo.out" }, 0.95);
+      // film 25.10: clear for the turn to face-on
+      tl.to("#hero-l1, #hero-l2", { opacity: 0, filter: "blur(14px)", duration: 0.26, ease: "power2.in", stagger: 0.05 }, 3.1);
+      tl.to("#hero-tag", { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power2.in" }, 3.12);
+      window.__timelines["hero"] = tl;
+    })();
+  </script>
+</template>

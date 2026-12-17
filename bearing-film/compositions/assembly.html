@@ -1,0 +1,81 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "NSC Black";
+      src: url("assets/fonts/NotoSansSC-Black-sub.woff2") format("woff2");
+      font-weight: 900;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+    }
+    .assembly-ch {
+      position: absolute;
+      top: 452px;
+      font-family: "NSC Black", sans-serif;
+      font-weight: 900;
+      font-size: 176px;
+      line-height: 1;
+      color: #111214;
+      white-space: nowrap;
+    }
+    #assembly-left {
+      left: 192px;
+    }
+    #assembly-right {
+      right: 222px;
+      display: flex;
+      align-items: baseline;
+    }
+    #assembly-right .ch,
+    #assembly-left .ch {
+      display: inline-block;
+    }
+    #assembly-dot {
+      display: inline-block;
+      width: 0.16em;
+      height: 0.16em;
+      border-radius: 50%;
+      background: var(--accent, #e10a23);
+      margin-left: 0.07em;
+    }
+    #assembly-en {
+      position: absolute;
+      left: 196px;
+      top: 664px;
+      font-family: "Inter", sans-serif;
+      font-weight: 400;
+      font-size: 28px;
+      letter-spacing: 0.42em;
+      color: rgba(17, 18, 20, 0.58);
+      white-space: nowrap;
+    }
+  </style>
+  <div id="root" data-composition-id="assembly" data-width="1920" data-height="1080">
+    <div id="assembly-title" class="clip" data-start="0" data-duration="2.2" data-track-index="0">
+      <div class="assembly-ch" id="assembly-left"><span class="ch" id="assembly-c1">装</span></div>
+      <div class="assembly-ch" id="assembly-right"><span class="ch" id="assembly-c2">配</span><span id="assembly-dot"></span></div>
+      <div id="assembly-en">ASSEMBLY</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // the two halves rush inward with the parts and stop dead on the snap (film 15.00)
+      tl.fromTo("#assembly-c1", { x: -620, opacity: 0, filter: "blur(16px)" }, { x: 0, opacity: 1, filter: "blur(0px)", duration: 0.55, ease: "power3.in" }, 0.45);
+      tl.fromTo("#assembly-c2", { x: 620, opacity: 0, filter: "blur(16px)" }, { x: 0, opacity: 1, filter: "blur(0px)", duration: 0.55, ease: "power3.in" }, 0.45);
+      // recoil: the same few pixels the parts bounce
+      tl.to("#assembly-c1", { x: 9, duration: 0.06, ease: "power2.out" }, 1.0);
+      tl.to("#assembly-c1", { x: 0, duration: 0.22, ease: "power2.inOut" }, 1.06);
+      tl.to("#assembly-c2", { x: -9, duration: 0.06, ease: "power2.out" }, 1.0);
+      tl.to("#assembly-c2", { x: 0, duration: 0.22, ease: "power2.inOut" }, 1.06);
+      tl.fromTo("#assembly-dot", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.28, ease: "back.out(3)" }, 1.12);
+      tl.fromTo("#assembly-en", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 1.22);
+      // film 15.82: clear the frame before the dive into the red ball
+      tl.to("#assembly-c1", { x: -80, opacity: 0, filter: "blur(12px)", duration: 0.24, ease: "power2.in" }, 1.82);
+      tl.to("#assembly-c2, #assembly-dot", { x: 80, opacity: 0, filter: "blur(12px)", duration: 0.24, ease: "power2.in" }, 1.82);
+      tl.to("#assembly-en", { opacity: 0, duration: 0.16 }, 1.82);
+      window.__timelines["assembly"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,105 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "NSC Bold";
+      src: url("assets/fonts/NotoSansSC-Bold-sub.woff2") format("woff2");
+      font-weight: 700;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+    }
+    #endcard-ground {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 70% 80% at 50% 44%, #161214 0%, #0a090a 52%, #050505 100%);
+    }
+    /* mark centre (960, 481), outer diameter 236 px: the plate's bearing lands exactly here */
+    #endcard-mark {
+      position: absolute;
+      left: 810px;
+      top: 331px;
+      width: 300px;
+      height: 300px;
+      overflow: visible;
+    }
+    #endcard-outer,
+    #endcard-inner {
+      stroke: var(--accent, #e10a23);
+    }
+    .endcard-dot {
+      fill: var(--accent, #e10a23);
+    }
+    #endcard-line {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 668px;
+      text-align: center;
+      font-family: "NSC Bold", sans-serif;
+      font-weight: 700;
+      font-size: 60px;
+      line-height: 1.1;
+      letter-spacing: 0.32em;
+      padding-left: 0.32em;
+      color: #f2f2f0;
+      white-space: nowrap;
+    }
+    #endcard-line .ch {
+      display: inline-block;
+    }
+    #endcard-black {
+      position: absolute;
+      inset: 0;
+      background: #000;
+    }
+  </style>
+  <div id="root" data-composition-id="endcard" data-width="1920" data-height="1080">
+    <div id="endcard-ground" class="clip" data-start="0" data-duration="4.5" data-track-index="0"></div>
+    <div id="endcard-content" class="clip" data-start="0" data-duration="4.5" data-track-index="1">
+      <svg id="endcard-mark" viewBox="-150 -150 300 300" aria-label="mark">
+        <g id="endcard-ghost">
+          <circle r="110" fill="none" stroke="rgba(242,242,240,0.16)" stroke-width="16" />
+          <circle r="67" fill="none" stroke="rgba(242,242,240,0.16)" stroke-width="16" />
+        </g>
+        <g id="endcard-red">
+          <circle id="endcard-outer" r="110" fill="none" stroke-width="16" transform="rotate(-90)" stroke-dasharray="691.15" stroke-dashoffset="691.15" />
+          <circle id="endcard-inner" r="67" fill="none" stroke-width="16" transform="rotate(-90) scale(1,-1)" stroke-dasharray="420.97" stroke-dashoffset="420.97" />
+          <circle class="endcard-dot" cx="0" cy="-88.5" r="8.2" />
+          <circle class="endcard-dot" cx="56.89" cy="-67.79" r="8.2" />
+          <circle class="endcard-dot" cx="87.16" cy="-15.37" r="8.2" />
+          <circle class="endcard-dot" cx="76.64" cy="44.25" r="8.2" />
+          <circle class="endcard-dot" cx="30.27" cy="83.16" r="8.2" />
+          <circle class="endcard-dot" cx="-30.27" cy="83.16" r="8.2" />
+          <circle class="endcard-dot" cx="-76.64" cy="44.25" r="8.2" />
+          <circle class="endcard-dot" cx="-87.16" cy="-15.37" r="8.2" />
+          <circle class="endcard-dot" cx="-56.89" cy="-67.79" r="8.2" />
+        </g>
+      </svg>
+      <div id="endcard-line"><span class="ch">只</span><span class="ch">为</span><span class="ch">这</span><span class="ch">一</span><span class="ch">圈</span></div>
+    </div>
+    <div id="endcard-black" class="clip" data-start="3.9" data-duration="0.6" data-track-index="2"></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // film 26.00, on the impact: the bearing's silhouette is left as a ghost and one red line
+      // goes round it once. Each ball lights as the line reaches it (times follow the same curve).
+      tl.fromTo("#endcard-outer", { attr: { "stroke-dashoffset": 691.15 } }, { attr: { "stroke-dashoffset": 0 }, duration: 0.95, ease: "power2.inOut" }, 0.08);
+      const dotTimes = [0.08, 0.368, 0.442, 0.495, 0.537, 0.573, 0.615, 0.668, 0.742];
+      document.querySelectorAll("#endcard-mark .endcard-dot").forEach((d, i) => {
+        tl.fromTo(d, { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.22, ease: "back.out(2.6)" }, dotTimes[i]);
+      });
+      tl.fromTo("#endcard-inner", { attr: { "stroke-dashoffset": 420.97 } }, { attr: { "stroke-dashoffset": 0 }, duration: 0.6, ease: "power2.inOut" }, 0.5);
+      tl.to("#endcard-ghost", { opacity: 0, duration: 0.5, ease: "power1.out" }, 1.05);
+      // the closed circle settles
+      tl.fromTo("#endcard-mark", { scale: 1 }, { scale: 1.035, duration: 0.1, ease: "power2.out", transformOrigin: "50% 50%" }, 1.03);
+      tl.to("#endcard-mark", { scale: 1, duration: 0.45, ease: "power3.out" }, 1.13);
+      // film 27.45: the line, one character at a time
+      tl.fromTo("#endcard-line .ch", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.7, ease: "power2.out", stagger: 0.13 }, 1.45);
+      // film 29.90 → 30.50: to black
+      tl.fromTo("#endcard-black", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power1.in" }, 3.9);
+      window.__timelines["endcard"] = tl;
+    })();
+  </script>
+</template>

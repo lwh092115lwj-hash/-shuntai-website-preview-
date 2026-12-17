@@ -1,0 +1,8 @@
+node_modules/
+src/node_modules
+src/bake/node_modules
+src/bake/world.bundle.js
+renders/
+snapshots/
+.thumbnails/
+.hyperframes/artifacts/

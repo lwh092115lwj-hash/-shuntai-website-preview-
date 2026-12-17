@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN" data-composition-variables='[{"id":"accent","type":"color","label":"Accent red","default":"#E10A23"}]'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/lib/gsap.min.js"></script>
+    <style>
+      :root {
+        --accent: #e10a23;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #000;
+      }
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #000;
+      }
+      #plate {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1920px;
+        height: 1080px;
+        object-fit: contain;
+        z-index: 1;
+      }
+      #precision,
+      #fx,
+      #grinding,
+      #measuring,
+      #assembly,
+      #motion,
+      #turn360,
+      #hero,
+      #endcard {
+        z-index: 2;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="30.5" data-width="1920" data-height="1080">
+      <!-- 3D plate: Three.js world in src/world, baked frame by frame with src/bake (see SPEC.md) -->
+      <video id="plate" class="clip" src="assets/plate.mp4" muted playsinline data-start="0" data-duration="26" data-track-index="0"></video>
+
+      <!-- titles: one scene per chapter -->
+      <div id="precision" data-composition-id="precision" data-composition-src="compositions/precision.html" data-start="2.6" data-duration="3.4" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="fx" data-composition-id="fx" data-composition-src="compositions/fx.html" data-start="6" data-duration="0.4" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="grinding" data-composition-id="grinding" data-composition-src="compositions/grinding.html" data-start="8" data-duration="3" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="measuring" data-composition-id="measuring" data-composition-src="compositions/measuring.html" data-start="11" data-duration="3" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="assembly" data-composition-id="assembly" data-composition-src="compositions/assembly.html" data-start="14" data-duration="2.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="motion" data-composition-id="motion" data-composition-src="compositions/motion.html" data-start="17" data-duration="3" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="turn360" data-composition-id="turn360" data-composition-src="compositions/turn360.html" data-start="20" data-duration="2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="hero" data-composition-id="hero" data-composition-src="compositions/hero.html" data-start="22" data-duration="3.5" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="endcard" data-composition-id="endcard" data-composition-src="compositions/endcard.html" data-start="26" data-duration="4.5" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+
+      <!-- music: "Rising Into Darkness" (AlesiaDavina, CC BY 4.0), entered 3 bars before its drop; cut on the bar at 26.0 -->
+      <audio id="music" class="clip" src="assets/audio/music-rising.mp3" data-start="0" data-duration="26" data-media-start="0" data-volume="1" data-fade-out="0.04" data-track-index="2"></audio>
+
+      <!-- effects: each lands one frame after its picture -->
+      <audio id="sfx-drop" class="clip" src="assets/audio/sfx-bass-boom.mp3" data-start="6.03" data-duration="5.3" data-volume="0.55" data-fade-out="1.5" data-track-index="3"></audio>
+      <audio id="sfx-grind" class="clip" src="assets/audio/sfx-grinder.mp3" data-start="8" data-duration="3" data-volume="0.55" data-fade-out="0.12" data-track-index="4"></audio>
+      <audio id="sfx-probe" class="clip" src="assets/audio/sfx-probe-click.mp3" data-start="11.69" data-duration="0.36" data-volume="1.6" data-track-index="3"></audio>
+      <audio id="sfx-rush" class="clip" src="assets/audio/sfx-whoosh-short.mp3" data-start="14.84" data-duration="0.56" data-volume="0.6" data-track-index="3"></audio>
+      <audio id="sfx-snap" class="clip" src="assets/audio/sfx-snap-impact.mp3" data-start="15.03" data-duration="2" data-volume="1.6" data-track-index="4"></audio>
+      <audio id="sfx-dive" class="clip" src="assets/audio/sfx-whoosh-cinematic.mp3" data-start="16.4" data-duration="2.45" data-media-start="1.9" data-volume="0.5" data-fade-out="0.6" data-track-index="3"></audio>
+      <audio id="sfx-count" class="clip" src="assets/audio/sfx-pop.mp3" data-start="21.62" data-duration="0.5" data-volume="0.5" data-track-index="3"></audio>
+      <audio id="sfx-riser" class="clip" src="assets/audio/sfx-riser.mp3" data-start="23.81" data-duration="2.4" data-volume="0.8" data-fade-out="0.2" data-track-index="3"></audio>
+      <audio id="sfx-final" class="clip" src="assets/audio/sfx-final-hit.mp3" data-start="25.93" data-duration="4.57" data-volume="0.85" data-fade-out="1.4" data-track-index="4"></audio>
+      <audio id="sfx-final-low" class="clip" src="assets/audio/sfx-impact-bass.mp3" data-start="25.99" data-duration="2.1" data-volume="0.45" data-track-index="5"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "NSC Black";
+      src: url("assets/fonts/NotoSansSC-Black-sub.woff2") format("woff2");
+      font-weight: 900;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+    }
+    #grinding-block {
+      position: absolute;
+      right: 192px;
+      top: 150px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+    }
+    #grinding-verb {
+      font-family: "NSC Black", sans-serif;
+      font-weight: 900;
+      font-size: 160px;
+      line-height: 1;
+      letter-spacing: 0.06em;
+      color: #f2f2f0;
+      white-space: nowrap;
+      display: flex;
+      align-items: baseline;
+    }
+    #grinding-verb .ch {
+      display: inline-block;
+    }
+    #grinding-dot {
+      display: inline-block;
+      width: 0.16em;
+      height: 0.16em;
+      border-radius: 50%;
+      background: var(--accent, #e10a23);
+      margin-left: 0.01em;
+    }
+    #grinding-en {
+      font-family: "Inter", sans-serif;
+      font-weight: 400;
+      font-size: 28px;
+      letter-spacing: 0.42em;
+      margin-right: -0.42em;
+      color: rgba(242, 242, 240, 0.62);
+      margin-top: 30px;
+      white-space: nowrap;
+    }
+  </style>
+  <div id="root" data-composition-id="grinding" data-width="1920" data-height="1080">
+    <div id="grinding-block" class="clip" data-start="0" data-duration="3" data-track-index="0">
+      <div id="grinding-verb"><span class="ch" id="grinding-c1">打</span><span class="ch" id="grinding-c2">磨</span><span id="grinding-dot"></span></div>
+      <div id="grinding-en">GRINDING</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // the two characters are thrown in from opposite edges and meet on the beat (film 8.50)
+      tl.fromTo("#grinding-c1", { x: -1180, opacity: 0, filter: "blur(18px)" }, { x: 0, opacity: 1, filter: "blur(0px)", duration: 0.36, ease: "expo.out" }, 0.14);
+      tl.fromTo("#grinding-c2", { x: 520, opacity: 0, filter: "blur(18px)" }, { x: 0, opacity: 1, filter: "blur(0px)", duration: 0.36, ease: "expo.out" }, 0.14);
+      tl.fromTo("#grinding-dot", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.52);
+      tl.fromTo("#grinding-en", { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.6, ease: "expo.out" }, 0.62);
+      // film 10.72: out in five frames
+      tl.to("#grinding-verb .ch, #grinding-dot", { opacity: 0, filter: "blur(14px)", duration: 0.18, ease: "power2.in" }, 2.72);
+      tl.to("#grinding-en", { opacity: 0, duration: 0.14 }, 2.72);
+      window.__timelines["grinding"] = tl;
+    })();
+  </script>
+</template>

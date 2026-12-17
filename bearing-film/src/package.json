@@ -1,0 +1,11 @@
+{
+  "name": "bearing-film-plate",
+  "private": true,
+  "description": "Three.js world for the 3D plate. npm install here, then bake/build.sh and bake/bake.cjs.",
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.187.0",
+    "three-bvh-csg": "0.0.19",
+    "three-mesh-bvh": "0.10.1"
+  }
+}

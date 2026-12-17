@@ -1,0 +1,65 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+    }
+    #turn360-wrap {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #turn360-count {
+      font-family: "Inter", sans-serif;
+      font-weight: 900;
+      font-size: 148px;
+      line-height: 1;
+      letter-spacing: -0.03em;
+      color: #f2f2f0;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      display: flex;
+      align-items: flex-start;
+      /* optical centre: the degree sign hangs off the right */
+      padding-left: 0.32em;
+    }
+    #turn360-deg {
+      display: inline-block;
+      color: var(--accent, #e10a23);
+      font-weight: 700;
+      margin-left: 0.04em;
+    }
+  </style>
+  <div id="root" data-composition-id="turn360" data-width="1920" data-height="1080">
+    <div id="turn360-wrap" class="clip" data-start="0" data-duration="2" data-track-index="0">
+      <div id="turn360-count"><span id="turn360-num">0</span><span id="turn360-deg">°</span></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const num = document.querySelector("#turn360-num");
+      const c = { v: 0 };
+      tl.fromTo("#turn360-count", { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" }, 0.02);
+      // same curve as the red ball's orbit in the plate (cubic in-out, film 20.10 → 21.60)
+      tl.fromTo(
+        c,
+        { v: 0 },
+        {
+          v: 360,
+          duration: 1.5,
+          ease: "power2.inOut",
+          onUpdate: () => {
+            num.textContent = String(Math.round(c.v));
+          },
+        },
+        0.1,
+      );
+      tl.fromTo("#turn360-deg", { scale: 1 }, { scale: 1.35, duration: 0.08, ease: "power2.out", transformOrigin: "50% 40%" }, 1.6);
+      tl.to("#turn360-deg", { scale: 1, duration: 0.3, ease: "power3.out" }, 1.68);
+      window.__timelines["turn360"] = tl;
+    })();
+  </script>
+</template>
